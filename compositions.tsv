@@ -427,3 +427,137 @@
 1e91	ẑ
 #	1e93	ẓ	[mark]
 #	1e95	ẕ	[mark]
+#	base: 0391 Α
+0386	Ά
+#	1f08	Ἀ	[mark]
+#	1f09	Ἁ	[mark]
+1fb8	Ᾰ
+1fb9	Ᾱ
+1fba	Ὰ
+#	1fbc	ᾼ	[mark]
+#	base: 0392 Β
+#	base: 0393 Γ
+#	base: 0394 Δ
+#	base: 0395 Ε
+0388	Έ
+#	1f18	Ἐ	[mark]
+#	1f19	Ἑ	[mark]
+1fc8	Ὲ
+#	base: 0396 Ζ
+#	base: 0397 Η
+0389	Ή
+#	1f28	Ἠ	[mark]
+#	1f29	Ἡ	[mark]
+1fca	Ὴ
+#	1fcc	ῌ	[mark]
+#	base: 0398 Θ
+#	base: 0399 Ι
+038a	Ί
+03aa	Ϊ
+#	1f38	Ἰ	[mark]
+#	1f39	Ἱ	[mark]
+1fd8	Ῐ
+1fd9	Ῑ
+1fda	Ὶ
+#	base: 039a Κ
+#	base: 039b Λ
+#	base: 039c Μ
+#	base: 039d Ν
+#	base: 039e Ξ
+#	base: 039f Ο
+038c	Ό
+#	1f48	Ὀ	[mark]
+#	1f49	Ὁ	[mark]
+1ff8	Ὸ
+#	base: 03a0 Π
+#	base: 03a1 Ρ
+#	1fec	Ῥ	[mark]
+#	base: 03a3 Σ
+#	base: 03a4 Τ
+#	base: 03a5 Υ
+038e	Ύ
+03ab	Ϋ
+#	1f59	Ὑ	[mark]
+1fe8	Ῠ
+1fe9	Ῡ
+1fea	Ὺ
+#	base: 03a6 Φ
+#	base: 03a7 Χ
+#	base: 03a8 Ψ
+#	base: 03a9 Ω
+038f	Ώ
+#	1f68	Ὠ	[mark]
+#	1f69	Ὡ	[mark]
+1ffa	Ὼ
+#	1ffc	ῼ	[mark]
+#	base: 03b1 α
+03ac	ά
+#	1f00	ἀ	[mark]
+#	1f01	ἁ	[mark]
+1f70	ὰ
+1fb0	ᾰ
+1fb1	ᾱ
+#	1fb3	ᾳ	[mark]
+#	1fb6	ᾶ	[mark]
+#	base: 03b2 β
+#	base: 03b3 γ
+#	base: 03b4 δ
+#	base: 03b5 ε
+03ad	έ
+#	1f10	ἐ	[mark]
+#	1f11	ἑ	[mark]
+1f72	ὲ
+#	base: 03b6 ζ
+#	base: 03b7 η
+03ae	ή
+#	1f20	ἠ	[mark]
+#	1f21	ἡ	[mark]
+1f74	ὴ
+#	1fc3	ῃ	[mark]
+#	1fc6	ῆ	[mark]
+#	base: 03b8 θ
+#	base: 03b9 ι
+03af	ί
+03ca	ϊ
+#	1f30	ἰ	[mark]
+#	1f31	ἱ	[mark]
+1f76	ὶ
+1fd0	ῐ
+1fd1	ῑ
+#	1fd6	ῖ	[mark]
+#	base: 03ba κ
+#	base: 03bb λ
+#	base: 03bc μ
+#	base: 03bd ν
+#	base: 03be ξ
+#	base: 03bf ο
+03cc	ό
+#	1f40	ὀ	[mark]
+#	1f41	ὁ	[mark]
+1f78	ὸ
+#	base: 03c0 π
+#	base: 03c1 ρ
+#	1fe4	ῤ	[mark]
+#	1fe5	ῥ	[mark]
+#	base: 03c2 ς
+#	base: 03c3 σ
+#	base: 03c4 τ
+#	base: 03c5 υ
+03cb	ϋ
+03cd	ύ
+#	1f50	ὐ	[mark]
+#	1f51	ὑ	[mark]
+1f7a	ὺ
+1fe0	ῠ
+1fe1	ῡ
+#	1fe6	ῦ	[mark]
+#	base: 03c6 φ
+#	base: 03c7 χ
+#	base: 03c8 ψ
+#	base: 03c9 ω
+03ce	ώ
+#	1f60	ὠ	[mark]
+#	1f61	ὡ	[mark]
+1f7c	ὼ
+#	1ff3	ῳ	[mark]
+#	1ff6	ῶ	[mark]

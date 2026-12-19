@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="gravecomb.varia" format="1">
+  <advance width="0"/>
+  <outline>
+    <contour>
+      <point x="-292.588" y="453" type="move" name="_Top"/>
+    </contour>
+    <contour>
+      <point x="-151" y="666.61" type="move" name="_Tonos"/>
+    </contour>
+    <contour>
+      <point x="-257.002" y="499.637" type="qcurve" smooth="yes"/>
+      <point x="-268.28" y="492.036"/>
+      <point x="-295.021" y="497.512"/>
+      <point x="-304.158" y="510.415" type="qcurve" smooth="yes"/>
+      <point x="-393.657" y="638.767" type="line" smooth="yes"/>
+      <point x="-402.197" y="650.389"/>
+      <point x="-396.037" y="679.007"/>
+      <point x="-384.759" y="686.608" type="qcurve" smooth="yes"/>
+      <point x="-373.137" y="695.148"/>
+      <point x="-347.337" y="690.014"/>
+      <point x="-337.259" y="676.769" type="qcurve" smooth="yes"/>
+      <point x="-248.698" y="548.76" type="line" smooth="yes"/>
+      <point x="-239.562" y="535.856"/>
+      <point x="-245.38" y="508.178"/>
+    </contour>
+  </outline>
+</glyph>

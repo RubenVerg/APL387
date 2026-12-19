@@ -52,7 +52,15 @@ lookup dotlessij {
 lookup marksub {
   lookupflag 0;
     sub [\Alpha \Beta \Gamma \uni0394 \Epsilon \Zeta \Eta \Theta \Iota \Kappa \Lambda \Mu \Nu 
-	\Xi \Omicron \Pi \Rho \Sigma \Tau \Upsilon \Phi \Chi \Psi \uni03A9 ] [\acutecomb ]'  by [\acutecomb.tonos ];
+	\Xi \Omicron \Pi \Rho \Sigma \Tau \Upsilon \Phi \Chi \Psi \uni03A9 \alpha 
+	\beta \gamma \delta \epsilon \zeta \eta \theta \iota \kappa \lambda 
+	\uni03BC \nu \xi \omicron \pi \rho \uni03C2 \sigma \tau \upsilon \phi \chi 
+	\psi \omega ] [\acutecomb ]'  by [\acutecomb.tonos ];
+    sub [\Alpha \Beta \Gamma \uni0394 \Epsilon \Zeta \Eta \Theta \Iota \Kappa \Lambda \Mu \Nu 
+	\Xi \Omicron \Pi \Rho \Sigma \Tau \Upsilon \Phi \Chi \Psi \uni03A9 \alpha 
+	\beta \gamma \delta \epsilon \zeta \eta \theta \iota \kappa \lambda 
+	\uni03BC \nu \xi \omicron \pi \rho \uni03C2 \sigma \tau \upsilon \phi \chi 
+	\psi \omega ] [\gravecomb ]'  by [\gravecomb.varia ];
 } marksub;
 
 feature ss01 {
@@ -270,8 +278,30 @@ feature mark {
 
 lookup Marktobaseattachmentlookup0 {
   lookupflag 0;
-  markClass [\acutecomb.tonos ] <anchor -151 667> @Tonos;
-  markClass [\tonos ] <anchor 449 667> @Tonos;
+  markClass [\acutecomb.tonos \gravecomb.varia ] <anchor -151 667> @Tonos;
+  markClass [\tonos \uni1FEF ] <anchor 449 667> @Tonos;
+  pos base [\Alpha ] <anchor 299 659> mark @Tonos;
+  pos base [\Beta ] <anchor 146 650> mark @Tonos;
+  pos base [\Gamma ] <anchor 155 650> mark @Tonos;
+  pos base [\uni0394 \Lambda ] <anchor 300 659> mark @Tonos;
+  pos base [\Epsilon ] <anchor 176 650> mark @Tonos;
+  pos base [\Zeta \Pi \Tau ] <anchor 152 650> mark @Tonos;
+  pos base [\Eta \Kappa ] <anchor 158 650> mark @Tonos;
+  pos base [\Theta \Omicron ] <anchor 226 663> mark @Tonos;
+  pos base [\Iota ] <anchor 150 651> mark @Tonos;
+  pos base [\Mu ] <anchor 145 657> mark @Tonos;
+  pos base [\Nu ] <anchor 139 650> mark @Tonos;
+  pos base [\Xi \Sigma ] <anchor 152 651> mark @Tonos;
+  pos base [\Rho ] <anchor 146 651> mark @Tonos;
+  pos base [\Upsilon ] <anchor 152 648> mark @Tonos;
+  pos base [\Phi ] <anchor 300 650> mark @Tonos;
+  pos base [\Chi ] <anchor 152 644> mark @Tonos;
+  pos base [\Psi ] <anchor 154 651> mark @Tonos;
+  pos base [\uni03A9 ] <anchor 234 664> mark @Tonos;
+} Marktobaseattachmentlookup0;
+
+lookup Marktobaseattachmentlookup1 {
+  lookupflag 0;
   markClass [\gravecomb ] <anchor -349 483> @Top;
   markClass [\acutecomb ] <anchor -331 483> @Top;
   markClass [\uni0302 ] <anchor -330 473> @Top;
@@ -286,6 +316,10 @@ lookup Marktobaseattachmentlookup0 {
   markClass [\uni20D7 \uni20D6 \uni20E1 ] <anchor -300 445> @Top;
   markClass [\uni030F ] <anchor -250 473> @Top;
   markClass [\hookabovecomb ] <anchor -303 500> @Top;
+  markClass [\acutecomb.tonos ] <anchor -349 453> @Top;
+  markClass [\tonos ] <anchor 251 453> @Top;
+  markClass [\gravecomb.varia ] <anchor -293 453> @Top;
+  markClass [\uni1FEF ] <anchor 307 453> @Top;
   markClass [\uni0326 ] <anchor -307 0> @Bottom;
   markClass [\uni0327 ] <anchor -303 0> @Bottom;
   markClass [\uni0328 ] <anchor -302 0> @Bottom;
@@ -294,7 +328,7 @@ lookup Marktobaseattachmentlookup0 {
   pos base [\A ] <anchor 507 20> mark @Ogonek
 	<anchor 298 0> mark @Bottom
 	<anchor 298 661> mark @Top;
-  pos base [\B ] <anchor 306 0> mark @Bottom
+  pos base [\B \Beta ] <anchor 306 0> mark @Bottom
 	<anchor 227 650> mark @Top;
   pos base [\C \uni0421 ] <anchor 312 -10> mark @Bottom
 	<anchor 312 659> mark @Top;
@@ -319,11 +353,11 @@ lookup Marktobaseattachmentlookup0 {
 	<anchor 295 651> mark @Top;
   pos base [\M ] <anchor 303 0> mark @Bottom
 	<anchor 300 657> mark @Top;
-  pos base [\N ] <anchor 303 0> mark @Bottom
+  pos base [\N \Nu ] <anchor 303 0> mark @Bottom
 	<anchor 295 650> mark @Top;
-  pos base [\O \theta \uni041E ] <anchor 300 -10> mark @Bottom
+  pos base [\O \Omicron \theta \uni041E ] <anchor 300 -10> mark @Bottom
 	<anchor 300 664> mark @Top;
-  pos base [\P \uni0420 ] <anchor 114 -1> mark @Bottom
+  pos base [\P \Rho \uni0420 ] <anchor 114 -1> mark @Bottom
 	<anchor 309 651> mark @Top;
   pos base [\Q ] <anchor 301 -10> mark @Bottom
 	<anchor 301 660> mark @Top;
@@ -331,7 +365,7 @@ lookup Marktobaseattachmentlookup0 {
 	<anchor 274 650> mark @Top;
   pos base [\S \uni0405 ] <anchor 299 -8> mark @Bottom
 	<anchor 283 660> mark @Top;
-  pos base [\T \uni0422 ] <anchor 299 0> mark @Bottom
+  pos base [\T \Phi \uni0422 ] <anchor 299 0> mark @Bottom
 	<anchor 300 650> mark @Top;
   pos base [\U ] <anchor 300 -10> mark @Bottom
 	<anchor 300 651> mark @Top;
@@ -339,11 +373,11 @@ lookup Marktobaseattachmentlookup0 {
 	<anchor 300 649> mark @Top;
   pos base [\W ] <anchor 300 -10> mark @Bottom
 	<anchor 300 653> mark @Top;
-  pos base [\X \uni0425 ] <anchor 293 0> mark @Bottom
+  pos base [\X \Chi \uni0425 ] <anchor 293 0> mark @Bottom
 	<anchor 300 644> mark @Top;
-  pos base [\Y ] <anchor 299 0> mark @Bottom
+  pos base [\Y \Upsilon ] <anchor 299 0> mark @Bottom
 	<anchor 300 648> mark @Top;
-  pos base [\Z ] <anchor 300 0> mark @Bottom
+  pos base [\Z \Zeta ] <anchor 300 0> mark @Bottom
 	<anchor 286 650> mark @Top;
   pos base [\a ] <anchor 462 18> mark @Ogonek
 	<anchor 296 483> mark @Top
@@ -399,74 +433,31 @@ lookup Marktobaseattachmentlookup0 {
 	<anchor 324 0> mark @Bottom;
   pos base [\uni0237 ] <anchor 283 472> mark @Top
 	<anchor 218 -188> mark @Bottom;
-  pos base [\Alpha ] <anchor 299 659> mark @Tonos
-	<anchor 299 659> mark @Top
+  pos base [\Alpha ] <anchor 299 659> mark @Top
 	<anchor 299 3> mark @Bottom;
-  pos base [\Beta ] <anchor 146 650> mark @Tonos
-	<anchor 306 0> mark @Bottom
-	<anchor 227 650> mark @Top;
-  pos base [\Gamma ] <anchor 155 650> mark @Tonos
-	<anchor 310 650> mark @Top
+  pos base [\Gamma ] <anchor 310 650> mark @Top
 	<anchor 123 0> mark @Bottom;
-  pos base [\uni0394 \Lambda ] <anchor 300 659> mark @Tonos
-	<anchor 300 0> mark @Bottom
+  pos base [\uni0394 \Lambda ] <anchor 300 0> mark @Bottom
 	<anchor 300 659> mark @Top;
-  pos base [\Epsilon ] <anchor 176 650> mark @Tonos
-	<anchor 322 650> mark @Top
+  pos base [\Epsilon ] <anchor 322 650> mark @Top
 	<anchor 322 0> mark @Bottom;
-  pos base [\Zeta ] <anchor 152 650> mark @Tonos
-	<anchor 286 650> mark @Top
-	<anchor 300 0> mark @Bottom;
-  pos base [\Eta ] <anchor 158 650> mark @Tonos
-	<anchor 300 0> mark @Bottom
+  pos base [\Eta \Pi \uni041D \uni041F ] <anchor 300 0> mark @Bottom
 	<anchor 300 650> mark @Top;
-  pos base [\Theta ] <anchor 226 663> mark @Tonos
-	<anchor 301 664> mark @Top
+  pos base [\Theta ] <anchor 301 664> mark @Top
 	<anchor 301 -10> mark @Bottom;
-  pos base [\Iota ] <anchor 150 651> mark @Tonos
-	<anchor 300 651> mark @Top
+  pos base [\Iota \Xi \uni0406 ] <anchor 300 651> mark @Top
 	<anchor 300 0> mark @Bottom;
-  pos base [\Kappa ] <anchor 158 650> mark @Tonos
-	<anchor 282 650> mark @Top
+  pos base [\Kappa \uni041A ] <anchor 282 650> mark @Top
 	<anchor 287 0> mark @Bottom;
-  pos base [\Mu ] <anchor 145 657> mark @Tonos
-	<anchor 300 657> mark @Top
+  pos base [\Mu \uni041C ] <anchor 300 657> mark @Top
 	<anchor 303 -1> mark @Bottom;
-  pos base [\Nu ] <anchor 139 650> mark @Tonos
-	<anchor 295 650> mark @Top
-	<anchor 303 0> mark @Bottom;
-  pos base [\Xi ] <anchor 152 651> mark @Tonos
-	<anchor 300 651> mark @Top
-	<anchor 300 0> mark @Bottom;
-  pos base [\Omicron ] <anchor 226 663> mark @Tonos
-	<anchor 300 664> mark @Top
-	<anchor 300 -10> mark @Bottom;
-  pos base [\Pi ] <anchor 152 650> mark @Tonos
-	<anchor 300 650> mark @Top
-	<anchor 300 0> mark @Bottom;
-  pos base [\Rho ] <anchor 146 651> mark @Tonos
-	<anchor 309 651> mark @Top
-	<anchor 114 -1> mark @Bottom;
-  pos base [\Sigma ] <anchor 152 651> mark @Tonos
-	<anchor 295 651> mark @Top
+  pos base [\Sigma ] <anchor 295 651> mark @Top
 	<anchor 295 0> mark @Bottom;
-  pos base [\Tau ] <anchor 152 650> mark @Tonos
-	<anchor 299 650> mark @Top
+  pos base [\Tau ] <anchor 299 650> mark @Top
 	<anchor 299 0> mark @Bottom;
-  pos base [\Upsilon ] <anchor 152 648> mark @Tonos
-	<anchor 300 648> mark @Top
-	<anchor 299 0> mark @Bottom;
-  pos base [\Phi ] <anchor 300 650> mark @Tonos
-	<anchor 300 650> mark @Top
-	<anchor 299 0> mark @Bottom;
-  pos base [\Chi ] <anchor 152 644> mark @Tonos
-	<anchor 300 644> mark @Top
-	<anchor 293 0> mark @Bottom;
-  pos base [\Psi ] <anchor 154 651> mark @Tonos
-	<anchor 299 650> mark @Top
+  pos base [\Psi ] <anchor 299 650> mark @Top
 	<anchor 298 0> mark @Bottom;
-  pos base [\uni03A9 ] <anchor 234 664> mark @Tonos
-	<anchor 294 664> mark @Top
+  pos base [\uni03A9 ] <anchor 294 664> mark @Top
 	<anchor 294 0> mark @Bottom;
   pos base [\alpha ] <anchor 283 479> mark @Top
 	<anchor 273 -10> mark @Bottom;
@@ -516,8 +507,6 @@ lookup Marktobaseattachmentlookup0 {
 	<anchor 300 -7> mark @Bottom;
   pos base [\uni0404 ] <anchor 316 -10> mark @Bottom
 	<anchor 316 659> mark @Top;
-  pos base [\uni0406 ] <anchor 300 0> mark @Bottom
-	<anchor 300 651> mark @Top;
   pos base [\uni040F ] <anchor 300 -106> mark @Bottom
 	<anchor 300 650> mark @Top;
   pos base [\uni0410 ] <anchor 299 3> mark @Bottom
@@ -537,14 +526,8 @@ lookup Marktobaseattachmentlookup0 {
 	<anchor 317 659> mark @Top;
   pos base [\uni0418 ] <anchor 300 0> mark @Bottom
 	<anchor 305 650> mark @Top;
-  pos base [\uni041A ] <anchor 287 0> mark @Bottom
-	<anchor 282 650> mark @Top;
   pos base [\uni041B ] <anchor 342 650> mark @Top
 	<anchor 329 0> mark @Bottom;
-  pos base [\uni041C ] <anchor 303 -1> mark @Bottom
-	<anchor 300 657> mark @Top;
-  pos base [\uni041D \uni041F ] <anchor 300 0> mark @Bottom
-	<anchor 300 650> mark @Top;
   pos base [\uni0423 ] <anchor 160 -2> mark @Bottom
 	<anchor 301 648> mark @Top;
   pos base [\uni0424 ] <anchor 300 0> mark @Bottom
@@ -837,7 +820,7 @@ lookup Marktobaseattachmentlookup0 {
 	<anchor 295 0> mark @Bottom;
   pos base [\w.propo ] <anchor 303 472> mark @Top
 	<anchor 300 -11> mark @Bottom;
-} Marktobaseattachmentlookup0;
+} Marktobaseattachmentlookup1;
 
 lookup Marktomarklookup1 {
   lookupflag 0;
@@ -885,34 +868,42 @@ feature mark {
  script DFLT;
      language dflt ;
       lookup Marktobaseattachmentlookup0;
+      lookup Marktobaseattachmentlookup1;
 
  script cans;
      language dflt ;
       lookup Marktobaseattachmentlookup0;
+      lookup Marktobaseattachmentlookup1;
 
  script cyrl;
      language dflt ;
       lookup Marktobaseattachmentlookup0;
+      lookup Marktobaseattachmentlookup1;
 
  script grek;
      language dflt ;
       lookup Marktobaseattachmentlookup0;
+      lookup Marktobaseattachmentlookup1;
 
  script latn;
      language dflt ;
       lookup Marktobaseattachmentlookup0;
+      lookup Marktobaseattachmentlookup1;
 
  script math;
      language dflt ;
       lookup Marktobaseattachmentlookup0;
+      lookup Marktobaseattachmentlookup1;
 
  script nko ;
      language dflt ;
       lookup Marktobaseattachmentlookup0;
+      lookup Marktobaseattachmentlookup1;
 
  script tfng;
      language dflt ;
       lookup Marktobaseattachmentlookup0;
+      lookup Marktobaseattachmentlookup1;
 } mark;
 
 feature mkmk {
@@ -969,28 +960,24 @@ feature mkmk {
 	\Oslashacute \oslashacute \uni0237 \uni0250 \uni0251 \uni0252 \uni0254 \uni0258 
 	\uni0259 \uni025B \uni025C \uni0269 \uni026B \uni0283 \circumflex \caron \breve 
 	\dotaccent \ring \ogonek \tilde \hungarumlaut \uni0376 \uni0377 \uni037B 
-	\uni037C \uni037D \uni037E \uni037F \Alphatonos \anoteleia \Epsilontonos 
-	\Etatonos \Iotatonos \Omicrontonos \Upsilontonos \Omegatonos 
-	\iotadieresistonos \Alpha \Beta \Gamma \uni0394 \Epsilon \Zeta \Eta \Theta \Iota 
-	\Kappa \Lambda \Mu \Nu \Xi \Omicron \Pi \Rho \Sigma \Tau \Upsilon \Phi \Chi \Psi 
-	\uni03A9 \Iotadieresis \Upsilondieresis \alphatonos \epsilontonos \etatonos 
-	\iotatonos \upsilondieresistonos \alpha \beta \gamma \delta \epsilon \zeta \eta 
-	\theta \iota \kappa \lambda \uni03BC \nu \xi \omicron \pi \rho \uni03C2 \sigma \tau 
-	\upsilon \phi \chi \psi \omega \iotadieresis \upsilondieresis \omicrontonos 
-	\upsilontonos \omegatonos \uni03D5 \uni03D6 \uni03DC \uni03DD \uni03F1 \uni03F2 
-	\uni03F3 \uni03F4 \uni03F5 \uni03F6 \uni03F7 \uni03F8 \uni03F9 \uni03FC \uni03FD 
-	\uni03FE \uni03FF \uni0400 \uni0401 \uni0402 \uni0403 \uni0404 \uni0405 \uni0406 
-	\uni0407 \uni0408 \uni040C \uni040D \uni040E \uni040F \uni0410 \uni0411 \uni0412 
-	\uni0413 \uni0414 \uni0415 \uni0416 \uni0417 \uni0418 \uni0419 \uni041A \uni041B 
-	\uni041C \uni041D \uni041E \uni041F \uni0420 \uni0421 \uni0422 \uni0423 \uni0424 
-	\uni0425 \uni0426 \uni0427 \uni0428 \uni0429 \uni042A \uni042B \uni042C \uni042D 
-	\uni042E \uni042F \uni0430 \uni0431 \uni0432 \uni0433 \uni0434 \uni0435 \uni0436 
-	\uni0437 \uni0438 \uni0439 \uni043A \uni043B \uni043C \uni043D \uni043E \uni043F 
-	\uni0440 \uni0441 \uni0442 \uni0443 \uni0444 \uni0445 \uni0446 \uni0447 \uni0448 
-	\uni0449 \uni044A \uni044B \uni044C \uni044D \uni044E \uni044F \uni0450 \uni0451 
-	\uni0453 \uni0454 \uni0455 \uni0456 \uni0457 \uni0458 \uni045E \uni1435 \uni1448 
-	\uni1E20 \wgrave \wacute \wdieresis \uni1E9E \uni1EAC \uni1EBD \ygrave \uni1EF9 
-	\endash \emdash \uni2015 \uni2016 \underscoredbl \quoteleft \quoteright 
+	\uni037C \uni037D \uni037E \uni037F \anoteleia \iotadieresistonos \Alpha \Beta 
+	\Gamma \uni0394 \Epsilon \Zeta \Eta \Theta \Iota \Kappa \Lambda \Mu \Nu \Xi \Omicron 
+	\Pi \Rho \Sigma \Tau \Upsilon \Phi \Chi \Psi \uni03A9 \upsilondieresistonos \alpha 
+	\beta \gamma \delta \epsilon \zeta \eta \theta \iota \kappa \lambda \uni03BC \nu \xi 
+	\omicron \pi \rho \uni03C2 \sigma \tau \upsilon \phi \chi \psi \omega \uni03D5 
+	\uni03D6 \uni03DC \uni03DD \uni03F1 \uni03F2 \uni03F3 \uni03F4 \uni03F5 \uni03F6 
+	\uni03F7 \uni03F8 \uni03F9 \uni03FC \uni03FD \uni03FE \uni03FF \uni0400 \uni0401 
+	\uni0402 \uni0403 \uni0404 \uni0405 \uni0406 \uni0407 \uni0408 \uni040C \uni040D 
+	\uni040E \uni040F \uni0410 \uni0411 \uni0412 \uni0413 \uni0414 \uni0415 \uni0416 
+	\uni0417 \uni0418 \uni0419 \uni041A \uni041B \uni041C \uni041D \uni041E \uni041F 
+	\uni0420 \uni0421 \uni0422 \uni0423 \uni0424 \uni0425 \uni0426 \uni0427 \uni0428 
+	\uni0429 \uni042A \uni042B \uni042C \uni042D \uni042E \uni042F \uni0430 \uni0431 
+	\uni0432 \uni0433 \uni0434 \uni0435 \uni0436 \uni0437 \uni0438 \uni0439 \uni043A 
+	\uni043B \uni043C \uni043D \uni043E \uni043F \uni0440 \uni0441 \uni0442 \uni0443 
+	\uni0444 \uni0445 \uni0446 \uni0447 \uni0448 \uni0449 \uni044A \uni044B \uni044C 
+	\uni044D \uni044E \uni044F \uni0450 \uni0451 \uni0453 \uni0454 \uni0455 \uni0456 
+	\uni0457 \uni0458 \uni045E \uni1435 \uni1448 \uni1E20 \uni1E9E \uni1EAC \endash 
+	\emdash \uni2015 \uni2016 \underscoredbl \quoteleft \quoteright 
 	\quotesinglbase \quotereversed \quotedblleft \quotedblright \quotedblbase 
 	\uni201F \dagger \daggerdbl \bullet \ellipsis \perthousand \guilsinglleft 
 	\guilsinglright \exclamdbl \uni203D \uni203F \fraction \uni2070 \uni2071 
@@ -1140,7 +1127,7 @@ feature mkmk {
 	\uni0302.alt01 \uni0304.alt01 \uni0308.case \uni0307.case \gravecomb.case 
 	\acutecomb.case \uni030B.case \uni0302.case \uni030A.case \tildecomb.case 
 	\uni0304.case \uni20D7 \uni20D6 \uni20E1 \uni20EE \uni20EF \uni030F 
-	\hookabovecomb \uni034D \acutecomb.tonos ];
+	\hookabovecomb \uni034D \acutecomb.tonos \gravecomb.varia \uni1FEF ];
 
 table GDEF {
   GlyphClassDef @GDEF_Simple, , @GDEF_Mark, ;

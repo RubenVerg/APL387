@@ -440,22 +440,8 @@
     <string>uni037E_.glif</string>
     <key>uni037F</key>
     <string>uni037F_.glif</string>
-    <key>Alphatonos</key>
-    <string>A_lphatonos.glif</string>
     <key>anoteleia</key>
     <string>anoteleia.glif</string>
-    <key>Epsilontonos</key>
-    <string>E_psilontonos.glif</string>
-    <key>Etatonos</key>
-    <string>E_tatonos.glif</string>
-    <key>Iotatonos</key>
-    <string>I_otatonos.glif</string>
-    <key>Omicrontonos</key>
-    <string>O_microntonos.glif</string>
-    <key>Upsilontonos</key>
-    <string>U_psilontonos.glif</string>
-    <key>Omegatonos</key>
-    <string>O_megatonos.glif</string>
     <key>iotadieresistonos</key>
     <string>iotadieresistonos.glif</string>
     <key>Alpha</key>
@@ -506,18 +492,6 @@
     <string>P_si.glif</string>
     <key>uni03A9</key>
     <string>uni03A_9.glif</string>
-    <key>Iotadieresis</key>
-    <string>I_otadieresis.glif</string>
-    <key>Upsilondieresis</key>
-    <string>U_psilondieresis.glif</string>
-    <key>alphatonos</key>
-    <string>alphatonos.glif</string>
-    <key>epsilontonos</key>
-    <string>epsilontonos.glif</string>
-    <key>etatonos</key>
-    <string>etatonos.glif</string>
-    <key>iotatonos</key>
-    <string>iotatonos.glif</string>
     <key>upsilondieresistonos</key>
     <string>upsilondieresistonos.glif</string>
     <key>alpha</key>
@@ -570,16 +544,6 @@
     <string>psi.glif</string>
     <key>omega</key>
     <string>omega.glif</string>
-    <key>iotadieresis</key>
-    <string>iotadieresis.glif</string>
-    <key>upsilondieresis</key>
-    <string>upsilondieresis.glif</string>
-    <key>omicrontonos</key>
-    <string>omicrontonos.glif</string>
-    <key>upsilontonos</key>
-    <string>upsilontonos.glif</string>
-    <key>omegatonos</key>
-    <string>omegatonos.glif</string>
     <key>uni03D5</key>
     <string>uni03D_5.glif</string>
     <key>uni03D6</key>
@@ -792,22 +756,10 @@
     <string>uni1448.glif</string>
     <key>uni1E20</key>
     <string>uni1E_20.glif</string>
-    <key>wgrave</key>
-    <string>wgrave.glif</string>
-    <key>wacute</key>
-    <string>wacute.glif</string>
-    <key>wdieresis</key>
-    <string>wdieresis.glif</string>
     <key>uni1E9E</key>
     <string>uni1E_9E_.glif</string>
     <key>uni1EAC</key>
     <string>uni1E_A_C_.glif</string>
-    <key>uni1EBD</key>
-    <string>uni1E_B_D_.glif</string>
-    <key>ygrave</key>
-    <string>ygrave.glif</string>
-    <key>uni1EF9</key>
-    <string>uni1E_F_9.glif</string>
     <key>endash</key>
     <string>endash.glif</string>
     <key>emdash</key>
@@ -2982,5 +2934,9 @@
     <string>acutecomb.tonos.glif</string>
     <key>tonos</key>
     <string>tonos.glif</string>
+    <key>gravecomb.varia</key>
+    <string>gravecomb.varia.glif</string>
+    <key>uni1FEF</key>
+    <string>uni1F_E_F_.glif</string>
   </dict>
 </plist>
