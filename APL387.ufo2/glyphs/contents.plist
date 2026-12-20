@@ -2938,5 +2938,23 @@
     <string>gravecomb.varia.glif</string>
     <key>uni1FEF</key>
     <string>uni1F_E_F_.glif</string>
+    <key>uni0311</key>
+    <string>uni0311.glif</string>
+    <key>dotbelowcomb</key>
+    <string>dotbelowcomb.glif</string>
+    <key>uni0325</key>
+    <string>uni0325.glif</string>
+    <key>uni0331</key>
+    <string>uni0331.glif</string>
+    <key>uni0332</key>
+    <string>uni0332.glif</string>
+    <key>uni032D</key>
+    <string>uni032D_.glif</string>
+    <key>uni0330</key>
+    <string>uni0330.glif</string>
+    <key>uni032E</key>
+    <string>uni032E_.glif</string>
+    <key>uni0324</key>
+    <string>uni0324.glif</string>
   </dict>
 </plist>

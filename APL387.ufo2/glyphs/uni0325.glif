@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="uni0325" format="1">
+  <advance width="0"/>
+  <unicode hex="0325"/>
+  <outline>
+    <contour>
+      <point x="-337" y="-202" type="move" name="MkBottom"/>
+    </contour>
+    <contour>
+      <point x="-337" y="23" type="move" name="_MkBottom"/>
+    </contour>
+    <contour>
+      <point x="-337" y="23" type="move" name="_Bottom"/>
+    </contour>
+    <contour>
+      <point x="-238" y="-100" type="qcurve" smooth="yes"/>
+      <point x="-238" y="-142"/>
+      <point x="-296" y="-202"/>
+      <point x="-378" y="-202"/>
+      <point x="-436" y="-142"/>
+      <point x="-436" y="-100" type="qcurve" smooth="yes"/>
+      <point x="-436" y="-61"/>
+      <point x="-377" y="-2"/>
+      <point x="-297" y="-2"/>
+      <point x="-238" y="-61"/>
+    </contour>
+    <contour>
+      <point x="-377" y="-101" type="qcurve" smooth="yes"/>
+      <point x="-377" y="-118"/>
+      <point x="-353" y="-143"/>
+      <point x="-321" y="-143"/>
+      <point x="-297" y="-118"/>
+      <point x="-297" y="-101" type="qcurve" smooth="yes"/>
+      <point x="-297" y="-85"/>
+      <point x="-321" y="-61"/>
+      <point x="-353" y="-61"/>
+      <point x="-377" y="-85"/>
+    </contour>
+  </outline>
+</glyph>

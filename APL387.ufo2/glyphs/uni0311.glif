@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="uni0311" format="1">
+  <advance width="0"/>
+  <unicode hex="0311"/>
+  <outline>
+    <contour>
+      <point x="-304" y="707" type="move" name="MkTop"/>
+    </contour>
+    <contour>
+      <point x="-304" y="496" type="move" name="_MkTop"/>
+    </contour>
+    <contour>
+      <point x="-304" y="496" type="move" name="_Top"/>
+    </contour>
+    <contour>
+      <point x="-457" y="547" type="qcurve" smooth="yes"/>
+      <point x="-457" y="599"/>
+      <point x="-367" y="673"/>
+      <point x="-241" y="673"/>
+      <point x="-151" y="599"/>
+      <point x="-151" y="547" type="qcurve" smooth="yes"/>
+      <point x="-151" y="516"/>
+      <point x="-187" y="516" type="qcurve" smooth="yes"/>
+      <point x="-222" y="516"/>
+      <point x="-222" y="547" type="qcurve" smooth="yes"/>
+      <point x="-222" y="574"/>
+      <point x="-271" y="615"/>
+      <point x="-337" y="615"/>
+      <point x="-386" y="574"/>
+      <point x="-386" y="547" type="qcurve" smooth="yes"/>
+      <point x="-386" y="516"/>
+      <point x="-421" y="516" type="qcurve" smooth="yes"/>
+      <point x="-457" y="516"/>
+    </contour>
+  </outline>
+</glyph>

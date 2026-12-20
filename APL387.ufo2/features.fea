@@ -46,7 +46,7 @@ lookup dotlessij {
   lookupflag 0;
     sub [\i \j \NameMe.1562 \NameMe.1563 \uni0456 \uni0458 ]'lookup undotij  [\gravecomb \acutecomb \uni0302 \tildecomb \uni0304 \uni0305 \uni0306 \uni0307 
 	\uni0308 \uni030A \uni030B \uni030C \uni20D7 \uni20D6 \uni20E1 \uni030F 
-	\hookabovecomb ] ;
+	\hookabovecomb \uni0311 ] ;
 } dotlessij;
 
 lookup marksub {
@@ -320,10 +320,19 @@ lookup Marktobaseattachmentlookup1 {
   markClass [\tonos ] <anchor 251 453> @Top;
   markClass [\gravecomb.varia ] <anchor -293 453> @Top;
   markClass [\uni1FEF ] <anchor 307 453> @Top;
+  markClass [\uni0311 ] <anchor -304 496> @Top;
   markClass [\uni0326 ] <anchor -307 0> @Bottom;
   markClass [\uni0327 ] <anchor -303 0> @Bottom;
   markClass [\uni0328 ] <anchor -302 0> @Bottom;
   markClass [\uni20EE \uni20EF \uni034D ] <anchor -300 0> @Bottom;
+  markClass [\dotbelowcomb ] <anchor -300 12> @Bottom;
+  markClass [\uni0325 ] <anchor -337 23> @Bottom;
+  markClass [\uni0331 ] <anchor -304 -57> @Bottom;
+  markClass [\uni0332 ] <anchor -300 -31> @Bottom;
+  markClass [\uni032D ] <anchor -300 -4> @Bottom;
+  markClass [\uni0330 ] <anchor -297 -24> @Bottom;
+  markClass [\uni032E ] <anchor -304 -7> @Bottom;
+  markClass [\uni0324 ] <anchor -296 -6> @Bottom;
   markClass [\uni0328 ] <anchor -302 0> @Ogonek;
   pos base [\A ] <anchor 507 20> mark @Ogonek
 	<anchor 298 0> mark @Bottom
@@ -828,6 +837,14 @@ lookup Marktomarklookup1 {
   markClass [\uni0327 ] <anchor -303 0> @MkBottom;
   markClass [\uni0328 ] <anchor -302 0> @MkBottom;
   markClass [\uni20EE \uni20EF \uni034D ] <anchor -300 0> @MkBottom;
+  markClass [\dotbelowcomb ] <anchor -300 12> @MkBottom;
+  markClass [\uni0325 ] <anchor -337 23> @MkBottom;
+  markClass [\uni0331 ] <anchor -304 -57> @MkBottom;
+  markClass [\uni0332 ] <anchor -300 -31> @MkBottom;
+  markClass [\uni032D ] <anchor -300 -4> @MkBottom;
+  markClass [\uni0330 ] <anchor -297 -24> @MkBottom;
+  markClass [\uni032E ] <anchor -304 -7> @MkBottom;
+  markClass [\uni0324 ] <anchor -296 -6> @MkBottom;
   markClass [\gravecomb ] <anchor -349 483> @MkTop;
   markClass [\acutecomb ] <anchor -331 483> @MkTop;
   markClass [\uni0302 ] <anchor -330 473> @MkTop;
@@ -842,6 +859,7 @@ lookup Marktomarklookup1 {
   markClass [\uni20D7 \uni20D6 \uni20E1 ] <anchor -300 445> @MkTop;
   markClass [\uni030F ] <anchor -250 473> @MkTop;
   markClass [\hookabovecomb ] <anchor -303 500> @MkTop;
+  markClass [\uni0311 ] <anchor -304 496> @MkTop;
   pos mark [\gravecomb ] <anchor -337 701> mark @MkTop;
   pos mark [\acutecomb ] <anchor -312 701> mark @MkTop;
   pos mark [\uni0302 ] <anchor -330 654> mark @MkTop;
@@ -861,6 +879,15 @@ lookup Marktomarklookup1 {
   pos mark [\uni20EE \uni20EF \uni034D ] <anchor -300 -306> mark @MkBottom;
   pos mark [\uni030F ] <anchor -250 670> mark @MkTop;
   pos mark [\hookabovecomb ] <anchor -288 700> mark @MkTop;
+  pos mark [\uni0311 ] <anchor -304 707> mark @MkTop;
+  pos mark [\dotbelowcomb ] <anchor -300 -161> mark @MkBottom;
+  pos mark [\uni0325 ] <anchor -337 -202> mark @MkBottom;
+  pos mark [\uni0331 ] <anchor -304 -189> mark @MkBottom;
+  pos mark [\uni0332 ] <anchor -300 -164> mark @MkBottom;
+  pos mark [\uni032D ] <anchor -300 -185> mark @MkBottom;
+  pos mark [\uni0330 ] <anchor -297 -196> mark @MkBottom;
+  pos mark [\uni032E ] <anchor -304 -218> mark @MkBottom;
+  pos mark [\uni0324 ] <anchor -296 -150> mark @MkBottom;
 } Marktomarklookup1;
 
 feature mark {
@@ -1127,7 +1154,8 @@ feature mkmk {
 	\uni0302.alt01 \uni0304.alt01 \uni0308.case \uni0307.case \gravecomb.case 
 	\acutecomb.case \uni030B.case \uni0302.case \uni030A.case \tildecomb.case 
 	\uni0304.case \uni20D7 \uni20D6 \uni20E1 \uni20EE \uni20EF \uni030F 
-	\hookabovecomb \uni034D \acutecomb.tonos \gravecomb.varia \uni1FEF ];
+	\hookabovecomb \uni034D \acutecomb.tonos \gravecomb.varia \uni1FEF \uni0311 
+	\dotbelowcomb \uni0325 \uni0331 \uni0332 \uni032D \uni0330 \uni032E \uni0324 ];
 
 table GDEF {
   GlyphClassDef @GDEF_Simple, , @GDEF_Mark, ;
