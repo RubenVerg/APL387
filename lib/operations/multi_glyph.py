@@ -61,7 +61,7 @@ class MultiGlyphOp(Operation[None]):
 					target.addReference(g.get(font).glyphname)
 			case MultiLayout.COMBINING:
 				if len(self.glyphs):
-					target.user_decomp = ' '.join(g.get(font).glyphname for g in self.glyphs)
+					target.user_decomp = ''.join(chr(g.get(font).unicode) for g in self.glyphs)
 				target.build()
 		if self.unlink:
 			target.unlinkRef()

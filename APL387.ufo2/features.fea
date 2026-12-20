@@ -61,6 +61,16 @@ lookup marksub {
 	\beta \gamma \delta \epsilon \zeta \eta \theta \iota \kappa \lambda 
 	\uni03BC \nu \xi \omicron \pi \rho \uni03C2 \sigma \tau \upsilon \phi \chi 
 	\psi \omega ] [\gravecomb ]'  by [\gravecomb.varia ];
+    sub [\Alpha \Beta \Gamma \uni0394 \Epsilon \Zeta \Eta \Theta \Iota \Kappa \Lambda \Mu \Nu 
+	\Xi \Omicron \Pi \Rho \Sigma \Tau \Upsilon \Phi \Chi \Psi \uni03A9 \alpha 
+	\beta \gamma \delta \epsilon \zeta \eta \theta \iota \kappa \lambda 
+	\uni03BC \nu \xi \omicron \pi \rho \uni03C2 \sigma \tau \upsilon \phi \chi 
+	\psi \omega ] [\uni0313 ]'  by [\uni0313.psili ];
+    sub [\Alpha \Beta \Gamma \uni0394 \Epsilon \Zeta \Eta \Theta \Iota \Kappa \Lambda \Mu \Nu 
+	\Xi \Omicron \Pi \Rho \Sigma \Tau \Upsilon \Phi \Chi \Psi \uni03A9 \alpha 
+	\beta \gamma \delta \epsilon \zeta \eta \theta \iota \kappa \lambda 
+	\uni03BC \nu \xi \omicron \pi \rho \uni03C2 \sigma \tau \upsilon \phi \chi 
+	\psi \omega ] [\uni0314 ]'  by [\uni0314.dasia ];
 } marksub;
 
 feature ss01 {
@@ -280,6 +290,10 @@ lookup Marktobaseattachmentlookup0 {
   lookupflag 0;
   markClass [\acutecomb.tonos \gravecomb.varia ] <anchor -151 667> @Tonos;
   markClass [\tonos \uni1FEF ] <anchor 449 667> @Tonos;
+  markClass [\uni0313.psili ] <anchor -108 667> @Tonos;
+  markClass [\uni0314.dasia ] <anchor -83 667> @Tonos;
+  markClass [\uni1FBF ] <anchor 492 667> @Tonos;
+  markClass [\uni1FFE ] <anchor 517 667> @Tonos;
   pos base [\Alpha ] <anchor 299 659> mark @Tonos;
   pos base [\Beta ] <anchor 146 650> mark @Tonos;
   pos base [\Gamma ] <anchor 155 650> mark @Tonos;
@@ -305,7 +319,7 @@ lookup Marktobaseattachmentlookup1 {
   markClass [\gravecomb ] <anchor -349 483> @Top;
   markClass [\acutecomb ] <anchor -331 483> @Top;
   markClass [\uni0302 ] <anchor -330 473> @Top;
-  markClass [\tildecomb ] <anchor -297 473> @Top;
+  markClass [\tildecomb \uni0342 ] <anchor -297 473> @Top;
   markClass [\uni0304 ] <anchor -300 484> @Top;
   markClass [\uni0305 ] <anchor -299 481> @Top;
   markClass [\uni0306 ] <anchor -304 482> @Top;
@@ -323,6 +337,8 @@ lookup Marktobaseattachmentlookup1 {
   markClass [\uni0311 ] <anchor -304 496> @Top;
   markClass [\uni0312 ] <anchor -297 479> @Top;
   markClass [\uni0313 \uni0315 \uni0314 ] <anchor -307 483> @Top;
+  markClass [\uni0313.psili \uni0314.dasia ] <anchor -307 463> @Top;
+  markClass [\uni1FBF \uni1FFE ] <anchor 293 463> @Top;
   markClass [\uni0326 ] <anchor -307 19> @Bottom;
   markClass [\uni0327 ] <anchor -303 0> @Bottom;
   markClass [\uni0328 ] <anchor -302 0> @Bottom;
@@ -837,12 +853,14 @@ lookup Marktobaseattachmentlookup1 {
 
 lookup Marktobaseattachmentlookup2 {
   lookupflag 0;
-  markClass [\uni0315 ] <anchor -107 483> @TopRight;
   markClass [\uni0326 ] <anchor -307 19> @SmallBottom;
   markClass [\dotbelowcomb ] <anchor -300 12> @SmallBottom;
   markClass [\uni0307 ] <anchor -300 473> @SmallTop;
   markClass [\uni0312 ] <anchor -297 479> @SmallTop;
   markClass [\uni0313 \uni0314 ] <anchor -307 483> @SmallTop;
+  markClass [\uni0313.psili \uni0314.dasia ] <anchor -307 463> @SmallTop;
+  markClass [\uni1FBF \uni1FFE ] <anchor 293 463> @SmallTop;
+  markClass [\uni0315 ] <anchor -107 483> @TopRight;
   pos base [\A ] <anchor 498 548> mark @TopRight;
   pos base [\b ] <anchor 543 583> mark @TopRight
 	<anchor 343 483> mark @SmallTop;
@@ -879,7 +897,7 @@ lookup Marktomarklookup1 {
   markClass [\gravecomb ] <anchor -349 483> @MkTop;
   markClass [\acutecomb ] <anchor -331 483> @MkTop;
   markClass [\uni0302 ] <anchor -330 473> @MkTop;
-  markClass [\tildecomb ] <anchor -297 473> @MkTop;
+  markClass [\tildecomb \uni0342 ] <anchor -297 473> @MkTop;
   markClass [\uni0304 ] <anchor -300 484> @MkTop;
   markClass [\uni0305 ] <anchor -299 481> @MkTop;
   markClass [\uni0306 ] <anchor -304 482> @MkTop;
@@ -894,10 +912,11 @@ lookup Marktomarklookup1 {
   markClass [\uni0312 ] <anchor -297 479> @MkTop;
   markClass [\uni0313 \uni0314 ] <anchor -307 483> @MkTop;
   markClass [\uni0315 ] <anchor -107 483> @MkTop;
+  markClass [\uni0313.psili \uni0314.dasia ] <anchor -307 463> @MkTop;
   pos mark [\gravecomb ] <anchor -337 701> mark @MkTop;
   pos mark [\acutecomb ] <anchor -312 701> mark @MkTop;
   pos mark [\uni0302 ] <anchor -330 654> mark @MkTop;
-  pos mark [\tildecomb ] <anchor -297 645> mark @MkTop;
+  pos mark [\tildecomb \uni0342 ] <anchor -297 645> mark @MkTop;
   pos mark [\uni0304 ] <anchor -300 616> mark @MkTop;
   pos mark [\uni0305 ] <anchor -299 614> mark @MkTop;
   pos mark [\uni0306 ] <anchor -304 673> mark @MkTop;
@@ -925,6 +944,7 @@ lookup Marktomarklookup1 {
   pos mark [\uni0312 ] <anchor -304 715> mark @MkTop;
   pos mark [\uni0313 \uni0314 ] <anchor -300 719> mark @MkTop;
   pos mark [\uni0315 ] <anchor -100 719> mark @MkTop;
+  pos mark [\uni0313.psili \uni0314.dasia ] <anchor -300 739> mark @MkTop;
 } Marktomarklookup1;
 
 feature mark {
@@ -1012,7 +1032,6 @@ feature mkmk {
      language dflt ;
       lookup Marktomarklookup1;
 } mkmk;
-#Mark attachment classes (defined in GDEF, used in lookupflags)
 
 @GDEF_Simple = [\.null \nonmarkingreturn \space \exclam \quotedbl \numbersign 
 	\dollar \percent \ampersand \quotesingle \parenleft \parenright \asterisk \plus 
@@ -1202,7 +1221,8 @@ feature mkmk {
 	\uni0304.case \uni20D7 \uni20D6 \uni20E1 \uni20EE \uni20EF \uni030F 
 	\hookabovecomb \uni034D \acutecomb.tonos \gravecomb.varia \uni1FEF \uni0311 
 	\dotbelowcomb \uni0325 \uni0331 \uni0332 \uni032D \uni0330 \uni032E \uni0324 
-	\uni0312 \uni0313 \uni0315 \uni0314 ];
+	\uni0312 \uni0313 \uni0315 \uni0314 \uni0313.psili \uni0314.dasia \uni1FBF 
+	\uni1FFE \uni0342 ];
 
 table GDEF {
   GlyphClassDef @GDEF_Simple, , @GDEF_Mark, ;

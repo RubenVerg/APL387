@@ -107,7 +107,11 @@ def common_late() -> Op_:
 		for line in reader:
 			if line[0] == '#': continue
 			codepoint = int(line[0], base=16)
-			yield multi_glyph(MultiLayout.COMBINING, glyph.ByCodepoint(codepoint), [])
+			if len(line) == 3 and len(line[2].strip()):
+				parts = [glyph.ByCodepoint(int(c, base=16)) for c in line[2].strip().split(' ')]
+			else:
+				parts = []
+			yield multi_glyph(MultiLayout.COMBINING, glyph.ByCodepoint(codepoint), parts)
 
 @operation
 def monospace() -> Op_:

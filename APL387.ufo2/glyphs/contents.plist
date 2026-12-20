@@ -2964,5 +2964,15 @@
     <string>uni0315.glif</string>
     <key>uni0314</key>
     <string>uni0314.glif</string>
+    <key>uni0313.psili</key>
+    <string>uni0313.psili.glif</string>
+    <key>uni0314.dasia</key>
+    <string>uni0314.dasia.glif</string>
+    <key>uni1FBF</key>
+    <string>uni1F_B_F_.glif</string>
+    <key>uni1FFE</key>
+    <string>uni1F_F_E_.glif</string>
+    <key>uni0342</key>
+    <string>uni0342.glif</string>
   </dict>
 </plist>
