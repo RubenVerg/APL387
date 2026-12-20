@@ -4,10 +4,13 @@
   <unicode hex="03B6"/>
   <outline>
     <contour>
+      <point x="213" y="-165" type="move" name="Bottom"/>
+    </contour>
+    <contour>
       <point x="288" y="651" type="move" name="Top"/>
     </contour>
     <contour>
-      <point x="232" y="-11" type="move" name="Bottom"/>
+      <point x="232" y="-11" type="move" name="SmallBottom"/>
     </contour>
     <contour>
       <point x="423" y="1" type="qcurve"/>

@@ -4,7 +4,10 @@
   <unicode hex="0070"/>
   <outline>
     <contour>
-      <point x="336" y="-10" type="move" name="Bottom"/>
+      <point x="343" y="-241" type="move" name="Bottom"/>
+    </contour>
+    <contour>
+      <point x="336" y="-10" type="move" name="SmallBottom"/>
     </contour>
     <contour>
       <point x="333" y="483" type="move" name="Top"/>

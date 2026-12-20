@@ -4,6 +4,12 @@
   <unicode hex="0068"/>
   <outline>
     <contour>
+      <point x="558" y="583" type="move" name="TopRight"/>
+    </contour>
+    <contour>
+      <point x="358" y="483" type="move" name="SmallTop"/>
+    </contour>
+    <contour>
       <point x="318" y="0" type="move" name="Bottom"/>
     </contour>
     <contour>

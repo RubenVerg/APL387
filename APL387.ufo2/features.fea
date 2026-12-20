@@ -321,7 +321,9 @@ lookup Marktobaseattachmentlookup1 {
   markClass [\gravecomb.varia ] <anchor -293 453> @Top;
   markClass [\uni1FEF ] <anchor 307 453> @Top;
   markClass [\uni0311 ] <anchor -304 496> @Top;
-  markClass [\uni0326 ] <anchor -307 0> @Bottom;
+  markClass [\uni0312 ] <anchor -297 479> @Top;
+  markClass [\uni0313 \uni0315 \uni0314 ] <anchor -307 483> @Top;
+  markClass [\uni0326 ] <anchor -307 19> @Bottom;
   markClass [\uni0327 ] <anchor -303 0> @Bottom;
   markClass [\uni0328 ] <anchor -302 0> @Bottom;
   markClass [\uni20EE \uni20EF \uni034D ] <anchor -300 0> @Bottom;
@@ -420,9 +422,9 @@ lookup Marktobaseattachmentlookup1 {
 	<anchor 312 483> mark @Top;
   pos base [\o \omicron \uni043E ] <anchor 301 -11> mark @Bottom
 	<anchor 301 484> mark @Top;
-  pos base [\p \uni0440 ] <anchor 336 -10> mark @Bottom
+  pos base [\p ] <anchor 343 -241> mark @Bottom
 	<anchor 333 483> mark @Top;
-  pos base [\q ] <anchor 264 -10> mark @Bottom
+  pos base [\q ] <anchor 257 -241> mark @Bottom
 	<anchor 267 483> mark @Top;
   pos base [\r ] <anchor 161 0> mark @Bottom
 	<anchor 315 483> mark @Top;
@@ -470,16 +472,16 @@ lookup Marktobaseattachmentlookup1 {
 	<anchor 294 0> mark @Bottom;
   pos base [\alpha ] <anchor 283 479> mark @Top
 	<anchor 273 -10> mark @Bottom;
-  pos base [\beta ] <anchor 305 646> mark @Top
-	<anchor 305 0> mark @Bottom;
+  pos base [\beta ] <anchor 342 -240> mark @Bottom
+	<anchor 305 646> mark @Top;
   pos base [\gamma ] <anchor 300 474> mark @Top
 	<anchor 296 -240> mark @Bottom;
   pos base [\delta ] <anchor 354 650> mark @Top
 	<anchor 286 -11> mark @Bottom;
   pos base [\epsilon ] <anchor 309 482> mark @Top
 	<anchor 321 -15> mark @Bottom;
-  pos base [\zeta ] <anchor 288 651> mark @Top
-	<anchor 232 -11> mark @Bottom;
+  pos base [\zeta ] <anchor 213 -165> mark @Bottom
+	<anchor 288 651> mark @Top;
   pos base [\eta ] <anchor 312 483> mark @Top
 	<anchor 315 0> mark @Bottom;
   pos base [\iota ] <anchor 275 473> mark @Top
@@ -492,8 +494,8 @@ lookup Marktobaseattachmentlookup1 {
 	<anchor 373 -11> mark @Bottom;
   pos base [\nu ] <anchor 284 472> mark @Top
 	<anchor 293 -10> mark @Bottom;
-  pos base [\xi ] <anchor 263 646> mark @Top
-	<anchor 267 -21> mark @Bottom;
+  pos base [\xi ] <anchor 213 -165> mark @Bottom
+	<anchor 263 646> mark @Top;
   pos base [\pi ] <anchor 287 473> mark @Top
 	<anchor 300 0> mark @Bottom;
   pos base [\rho ] <anchor 318 483> mark @Top
@@ -589,6 +591,8 @@ lookup Marktobaseattachmentlookup1 {
 	<anchor 300 474> mark @Top;
   pos base [\uni043F ] <anchor 303 1> mark @Bottom
 	<anchor 300 473> mark @Top;
+  pos base [\uni0440 ] <anchor 336 -10> mark @Bottom
+	<anchor 333 483> mark @Top;
   pos base [\uni0442 ] <anchor 300 0> mark @Bottom
 	<anchor 300 472> mark @Top;
   pos base [\uni0443 ] <anchor 206 -211> mark @Bottom
@@ -831,9 +835,36 @@ lookup Marktobaseattachmentlookup1 {
 	<anchor 300 -11> mark @Bottom;
 } Marktobaseattachmentlookup1;
 
+lookup Marktobaseattachmentlookup2 {
+  lookupflag 0;
+  markClass [\uni0315 ] <anchor -107 483> @TopRight;
+  markClass [\uni0326 ] <anchor -307 19> @SmallBottom;
+  markClass [\dotbelowcomb ] <anchor -300 12> @SmallBottom;
+  markClass [\uni0307 ] <anchor -300 473> @SmallTop;
+  markClass [\uni0312 ] <anchor -297 479> @SmallTop;
+  markClass [\uni0313 \uni0314 ] <anchor -307 483> @SmallTop;
+  pos base [\A ] <anchor 498 548> mark @TopRight;
+  pos base [\b ] <anchor 543 583> mark @TopRight
+	<anchor 343 483> mark @SmallTop;
+  pos base [\d ] <anchor 563 549> mark @TopRight
+	<anchor 257 483> mark @SmallTop;
+  pos base [\h ] <anchor 558 583> mark @TopRight
+	<anchor 358 483> mark @SmallTop;
+  pos base [\k ] <anchor 510 600> mark @TopRight
+	<anchor 310 500> mark @SmallTop;
+  pos base [\l ] <anchor 452 539> mark @TopRight;
+  pos base [\p ] <anchor 336 -10> mark @SmallBottom;
+  pos base [\q ] <anchor 264 -10> mark @SmallBottom;
+  pos base [\t ] <anchor 439 539> mark @TopRight;
+  pos base [\y ] <anchor 423 0> mark @SmallBottom;
+  pos base [\beta ] <anchor 305 0> mark @SmallBottom;
+  pos base [\zeta ] <anchor 232 -11> mark @SmallBottom;
+  pos base [\xi ] <anchor 267 -21> mark @SmallBottom;
+} Marktobaseattachmentlookup2;
+
 lookup Marktomarklookup1 {
   lookupflag 0;
-  markClass [\uni0326 ] <anchor -307 0> @MkBottom;
+  markClass [\uni0326 ] <anchor -307 19> @MkBottom;
   markClass [\uni0327 ] <anchor -303 0> @MkBottom;
   markClass [\uni0328 ] <anchor -302 0> @MkBottom;
   markClass [\uni20EE \uni20EF \uni034D ] <anchor -300 0> @MkBottom;
@@ -860,6 +891,9 @@ lookup Marktomarklookup1 {
   markClass [\uni030F ] <anchor -250 473> @MkTop;
   markClass [\hookabovecomb ] <anchor -303 500> @MkTop;
   markClass [\uni0311 ] <anchor -304 496> @MkTop;
+  markClass [\uni0312 ] <anchor -297 479> @MkTop;
+  markClass [\uni0313 \uni0314 ] <anchor -307 483> @MkTop;
+  markClass [\uni0315 ] <anchor -107 483> @MkTop;
   pos mark [\gravecomb ] <anchor -337 701> mark @MkTop;
   pos mark [\acutecomb ] <anchor -312 701> mark @MkTop;
   pos mark [\uni0302 ] <anchor -330 654> mark @MkTop;
@@ -888,6 +922,9 @@ lookup Marktomarklookup1 {
   pos mark [\uni0330 ] <anchor -297 -196> mark @MkBottom;
   pos mark [\uni032E ] <anchor -304 -218> mark @MkBottom;
   pos mark [\uni0324 ] <anchor -296 -150> mark @MkBottom;
+  pos mark [\uni0312 ] <anchor -304 715> mark @MkTop;
+  pos mark [\uni0313 \uni0314 ] <anchor -300 719> mark @MkTop;
+  pos mark [\uni0315 ] <anchor -100 719> mark @MkTop;
 } Marktomarklookup1;
 
 feature mark {
@@ -896,41 +933,49 @@ feature mark {
      language dflt ;
       lookup Marktobaseattachmentlookup0;
       lookup Marktobaseattachmentlookup1;
+      lookup Marktobaseattachmentlookup2;
 
  script cans;
      language dflt ;
       lookup Marktobaseattachmentlookup0;
       lookup Marktobaseattachmentlookup1;
+      lookup Marktobaseattachmentlookup2;
 
  script cyrl;
      language dflt ;
       lookup Marktobaseattachmentlookup0;
       lookup Marktobaseattachmentlookup1;
+      lookup Marktobaseattachmentlookup2;
 
  script grek;
      language dflt ;
       lookup Marktobaseattachmentlookup0;
       lookup Marktobaseattachmentlookup1;
+      lookup Marktobaseattachmentlookup2;
 
  script latn;
      language dflt ;
       lookup Marktobaseattachmentlookup0;
       lookup Marktobaseattachmentlookup1;
+      lookup Marktobaseattachmentlookup2;
 
  script math;
      language dflt ;
       lookup Marktobaseattachmentlookup0;
       lookup Marktobaseattachmentlookup1;
+      lookup Marktobaseattachmentlookup2;
 
  script nko ;
      language dflt ;
       lookup Marktobaseattachmentlookup0;
       lookup Marktobaseattachmentlookup1;
+      lookup Marktobaseattachmentlookup2;
 
  script tfng;
      language dflt ;
       lookup Marktobaseattachmentlookup0;
       lookup Marktobaseattachmentlookup1;
+      lookup Marktobaseattachmentlookup2;
 } mark;
 
 feature mkmk {
@@ -967,6 +1012,7 @@ feature mkmk {
      language dflt ;
       lookup Marktomarklookup1;
 } mkmk;
+#Mark attachment classes (defined in GDEF, used in lookupflags)
 
 @GDEF_Simple = [\.null \nonmarkingreturn \space \exclam \quotedbl \numbersign 
 	\dollar \percent \ampersand \quotesingle \parenleft \parenright \asterisk \plus 
@@ -1155,7 +1201,8 @@ feature mkmk {
 	\acutecomb.case \uni030B.case \uni0302.case \uni030A.case \tildecomb.case 
 	\uni0304.case \uni20D7 \uni20D6 \uni20E1 \uni20EE \uni20EF \uni030F 
 	\hookabovecomb \uni034D \acutecomb.tonos \gravecomb.varia \uni1FEF \uni0311 
-	\dotbelowcomb \uni0325 \uni0331 \uni0332 \uni032D \uni0330 \uni032E \uni0324 ];
+	\dotbelowcomb \uni0325 \uni0331 \uni0332 \uni032D \uni0330 \uni032E \uni0324 
+	\uni0312 \uni0313 \uni0315 \uni0314 ];
 
 table GDEF {
   GlyphClassDef @GDEF_Simple, , @GDEF_Mark, ;
