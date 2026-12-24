@@ -4,6 +4,9 @@
   <unicode hex="00B7"/>
   <outline>
     <contour>
+      <point x="300" y="315" type="move" name="_Middle"/>
+    </contour>
+    <contour>
       <point x="250" y="315" type="qcurve" smooth="yes"/>
       <point x="250" y="294"/>
       <point x="279" y="266"/>

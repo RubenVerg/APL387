@@ -129,6 +129,7 @@ def monospace() -> Op_:
 		chars = sorted(gl.unicode for gl in (yield query.glyphs()) if gl.unicode != -1)
 		file.write(pages.chars(old='APL385', new='APL387', chars=chars))
 
+	yield export(f'{path}/output/APL387-prebake', extensions=['sfd'])
 	yield baked(lambda subset: export_one('APL387', subset), lambda fea: fea.startswith('ss') or fea.startswith('cv'))
 
 @operation

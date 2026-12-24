@@ -286,8 +286,6 @@
     <string>oslash.glif</string>
     <key>thorn</key>
     <string>thorn.glif</string>
-    <key>dcaron</key>
-    <string>dcaron.glif</string>
     <key>Dcroat</key>
     <string>D_croat.glif</string>
     <key>dcroat</key>
@@ -300,14 +298,6 @@
     <string>ij.glif</string>
     <key>kgreenlandic</key>
     <string>kgreenlandic.glif</string>
-    <key>Lcaron</key>
-    <string>L_caron.glif</string>
-    <key>lcaron</key>
-    <string>lcaron.glif</string>
-    <key>Ldot</key>
-    <string>L_dot.glif</string>
-    <key>ldot</key>
-    <string>ldot.glif</string>
     <key>Lslash</key>
     <string>L_slash.glif</string>
     <key>lslash</key>
@@ -322,10 +312,6 @@
     <string>O_E_.glif</string>
     <key>oe</key>
     <string>oe.glif</string>
-    <key>Tbar</key>
-    <string>T_bar.glif</string>
-    <key>tbar</key>
-    <string>tbar.glif</string>
     <key>longs</key>
     <string>longs.glif</string>
     <key>uni0186</key>
@@ -2974,5 +2960,9 @@
     <string>uni1F_F_E_.glif</string>
     <key>uni0342</key>
     <string>uni0342.glif</string>
+    <key>uni0335</key>
+    <string>uni0335.glif</string>
+    <key>uni0336</key>
+    <string>uni0336.glif</string>
   </dict>
 </plist>

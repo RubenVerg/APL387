@@ -3,6 +3,9 @@
   <advance width="600"/>
   <outline>
     <contour>
+      <point x="304" y="325" type="move" name="Stroke"/>
+    </contour>
+    <contour>
       <point x="303.55" y="0" type="move" name="Bottom"/>
     </contour>
     <contour>

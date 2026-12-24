@@ -4,13 +4,24 @@
   <unicode hex="25CC"/>
   <outline>
     <contour>
-      <point x="299" y="36" type="move" name="Bottom"/>
+      <point x="516.635" y="574" type="move" name="TopRight"/>
+    </contour>
+    <contour>
+      <point x="301" y="36" type="move" name="Ogonek"/>
+    </contour>
+    <contour>
+      <point x="299" y="325" type="move" name="Stroke"/>
+    </contour>
+    <contour>
+      <point x="299" y="325" type="move" name="Middle"/>
+    </contour>
+    <contour>
+      <point x="301" y="36" type="move" name="Bottom"/>
     </contour>
     <contour>
       <point x="299" y="614" type="move" name="Top"/>
     </contour>
     <contour>
-      <point x="315.764" y="614"/>
       <point x="339.5" y="590.264"/>
       <point x="339.5" y="556.736"/>
       <point x="315.764" y="533"/>
@@ -18,6 +29,7 @@
       <point x="258.5" y="556.736"/>
       <point x="258.5" y="590.264"/>
       <point x="282.236" y="614"/>
+      <point x="315.764" y="614"/>
     </contour>
     <contour>
       <point x="421.457" y="581.162" type="qcurve" smooth="yes"/>
@@ -100,7 +112,6 @@
       <point x="60.2777" y="487.786"/>
     </contour>
     <contour>
-      <point x="565.264" y="366.5"/>
       <point x="589" y="342.764"/>
       <point x="589" y="309.236"/>
       <point x="565.264" y="285.5"/>
@@ -108,9 +119,9 @@
       <point x="508" y="309.236"/>
       <point x="508" y="342.764"/>
       <point x="531.736" y="366.5"/>
+      <point x="565.264" y="366.5"/>
     </contour>
     <contour>
-      <point x="68.2644" y="364.5"/>
       <point x="92" y="340.764"/>
       <point x="92" y="307.236"/>
       <point x="68.2644" y="283.5"/>
@@ -118,6 +129,7 @@
       <point x="11" y="307.236"/>
       <point x="11" y="340.764"/>
       <point x="34.7356" y="364.5"/>
+      <point x="68.2644" y="364.5"/>
     </contour>
     <contour>
       <point x="513.779" y="242.07" type="qcurve" smooth="yes"/>
@@ -200,7 +212,6 @@
       <point x="152.602" y="148.695"/>
     </contour>
     <contour>
-      <point x="317.764" y="117"/>
       <point x="341.5" y="93.2644"/>
       <point x="341.5" y="59.7356"/>
       <point x="317.764" y="36"/>
@@ -208,6 +219,7 @@
       <point x="260.5" y="59.7356"/>
       <point x="260.5" y="93.2644"/>
       <point x="284.236" y="117"/>
+      <point x="317.764" y="117"/>
     </contour>
   </outline>
 </glyph>

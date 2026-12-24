@@ -26,7 +26,10 @@ class ExportOp(Operation[None]):
 
 	def _perform(self, font: font) -> None:
 		for ext in self.extensions:
-			font.generate(f'{self.font_path}.{ext}')
+			if ext in ['sfd', 'sfdir']:
+				font.save(f'{self.font_path}.{ext}')
+			else:
+				font.generate(f'{self.font_path}.{ext}')
 
 	@property
 	def name(self) -> str:

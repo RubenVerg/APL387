@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="uni0335" format="1">
+  <advance width="0"/>
+  <unicode hex="0335"/>
+  <outline>
+    <contour>
+      <point x="-302" y="363" type="move" name="_Stroke"/>
+    </contour>
+    <contour>
+      <point x="-147" y="398" type="line" smooth="yes"/>
+      <point x="-133" y="398"/>
+      <point x="-115" y="378"/>
+      <point x="-115" y="348"/>
+      <point x="-135" y="329"/>
+      <point x="-149" y="329" type="qcurve" smooth="yes"/>
+      <point x="-454" y="329" type="line" smooth="yes"/>
+      <point x="-469" y="329"/>
+      <point x="-489" y="349"/>
+      <point x="-489" y="363" type="qcurve" smooth="yes"/>
+      <point x="-489" y="376"/>
+      <point x="-470" y="398"/>
+      <point x="-457" y="398" type="qcurve" smooth="yes"/>
+    </contour>
+  </outline>
+</glyph>
