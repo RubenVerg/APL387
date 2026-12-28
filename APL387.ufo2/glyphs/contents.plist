@@ -330,10 +330,6 @@
     <string>uni01E_2.glif</string>
     <key>uni01E3</key>
     <string>uni01E_3.glif</string>
-    <key>Aringacute</key>
-    <string>A_ringacute.glif</string>
-    <key>aringacute</key>
-    <string>aringacute.glif</string>
     <key>AEacute</key>
     <string>A_E_acute.glif</string>
     <key>aeacute</key>
@@ -428,8 +424,6 @@
     <string>uni037F_.glif</string>
     <key>anoteleia</key>
     <string>anoteleia.glif</string>
-    <key>iotadieresistonos</key>
-    <string>iotadieresistonos.glif</string>
     <key>Alpha</key>
     <string>A_lpha.glif</string>
     <key>Beta</key>
@@ -478,8 +472,6 @@
     <string>P_si.glif</string>
     <key>uni03A9</key>
     <string>uni03A_9.glif</string>
-    <key>upsilondieresistonos</key>
-    <string>upsilondieresistonos.glif</string>
     <key>alpha</key>
     <string>alpha.glif</string>
     <key>beta</key>
@@ -714,8 +706,6 @@
     <string>uni1448.glif</string>
     <key>uni1E9E</key>
     <string>uni1E_9E_.glif</string>
-    <key>uni1EAC</key>
-    <string>uni1E_A_C_.glif</string>
     <key>endash</key>
     <string>endash.glif</string>
     <key>emdash</key>
@@ -2952,5 +2942,19 @@
     <string>uni0353.glif</string>
     <key>uni0359</key>
     <string>uni0359.glif</string>
+    <key>uni1FCE</key>
+    <string>uni1F_C_E_.glif</string>
+    <key>uni1FCD</key>
+    <string>uni1F_C_D_.glif</string>
+    <key>uni1FDE</key>
+    <string>uni1F_D_E_.glif</string>
+    <key>uni1FDD</key>
+    <string>uni1F_D_D_.glif</string>
+    <key>uni1FEE</key>
+    <string>uni1F_E_E_.glif</string>
+    <key>uni1FED</key>
+    <string>uni1F_E_D_.glif</string>
+    <key>uni1FC1</key>
+    <string>uni1F_C_1.glif</string>
   </dict>
 </plist>

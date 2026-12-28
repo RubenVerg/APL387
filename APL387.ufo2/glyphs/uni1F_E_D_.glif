@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="uni1FED" format="1">
+  <advance width="600"/>
+  <unicode hex="1FED"/>
+  <outline>
+    <contour>
+      <point x="296" y="533" type="move" name="_Top"/>
+    </contour>
+    <contour>
+      <point x="296" y="533" type="move" name="_MkTop"/>
+    </contour>
+    <contour>
+      <point x="296" y="837" type="move" name="MkTop"/>
+    </contour>
+    <contour>
+      <point x="342.998" y="619.637" type="qcurve" smooth="yes"/>
+      <point x="331.72" y="612.036"/>
+      <point x="304.979" y="617.512"/>
+      <point x="295.842" y="630.415" type="qcurve" smooth="yes"/>
+      <point x="206.343" y="758.767" type="line" smooth="yes"/>
+      <point x="197.803" y="770.389"/>
+      <point x="203.963" y="799.007"/>
+      <point x="215.241" y="806.608" type="qcurve" smooth="yes"/>
+      <point x="226.863" y="815.148"/>
+      <point x="252.663" y="810.014"/>
+      <point x="262.741" y="796.769" type="qcurve" smooth="yes"/>
+      <point x="351.302" y="668.76" type="line" smooth="yes"/>
+      <point x="360.438" y="655.856"/>
+      <point x="354.62" y="628.178"/>
+    </contour>
+    <contour>
+      <point x="345.67" y="796.769" type="move" smooth="yes"/>
+    </contour>
+    <contour>
+      <point x="187" y="697"/>
+      <point x="218" y="665"/>
+      <point x="218" y="621"/>
+      <point x="187" y="590"/>
+      <point x="143" y="590"/>
+      <point x="112" y="621"/>
+      <point x="112" y="665"/>
+      <point x="143" y="697"/>
+    </contour>
+    <contour>
+      <point x="457" y="697"/>
+      <point x="488" y="665"/>
+      <point x="488" y="621"/>
+      <point x="457" y="590"/>
+      <point x="413" y="590"/>
+      <point x="382" y="621"/>
+      <point x="382" y="665"/>
+      <point x="413" y="697"/>
+    </contour>
+  </outline>
+</glyph>
