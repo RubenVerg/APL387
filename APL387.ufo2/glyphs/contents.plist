@@ -564,30 +564,16 @@
     <string>uni03F_E_.glif</string>
     <key>uni03FF</key>
     <string>uni03F_F_.glif</string>
-    <key>uni0400</key>
-    <string>uni0400.glif</string>
-    <key>uni0401</key>
-    <string>uni0401.glif</string>
     <key>uni0402</key>
     <string>uni0402.glif</string>
-    <key>uni0403</key>
-    <string>uni0403.glif</string>
     <key>uni0404</key>
     <string>uni0404.glif</string>
     <key>uni0405</key>
     <string>uni0405.glif</string>
     <key>uni0406</key>
     <string>uni0406.glif</string>
-    <key>uni0407</key>
-    <string>uni0407.glif</string>
     <key>uni0408</key>
     <string>uni0408.glif</string>
-    <key>uni040C</key>
-    <string>uni040C_.glif</string>
-    <key>uni040D</key>
-    <string>uni040D_.glif</string>
-    <key>uni040E</key>
-    <string>uni040E_.glif</string>
     <key>uni040F</key>
     <string>uni040F_.glif</string>
     <key>uni0410</key>
@@ -608,8 +594,6 @@
     <string>uni0417.glif</string>
     <key>uni0418</key>
     <string>uni0418.glif</string>
-    <key>uni0419</key>
-    <string>uni0419.glif</string>
     <key>uni041A</key>
     <string>uni041A_.glif</string>
     <key>uni041B</key>
@@ -672,8 +656,6 @@
     <string>uni0437.glif</string>
     <key>uni0438</key>
     <string>uni0438.glif</string>
-    <key>uni0439</key>
-    <string>uni0439.glif</string>
     <key>uni043A</key>
     <string>uni043A_.glif</string>
     <key>uni043B</key>
@@ -718,30 +700,18 @@
     <string>uni044E_.glif</string>
     <key>uni044F</key>
     <string>uni044F_.glif</string>
-    <key>uni0450</key>
-    <string>uni0450.glif</string>
-    <key>uni0451</key>
-    <string>uni0451.glif</string>
-    <key>uni0453</key>
-    <string>uni0453.glif</string>
     <key>uni0454</key>
     <string>uni0454.glif</string>
     <key>uni0455</key>
     <string>uni0455.glif</string>
     <key>uni0456</key>
     <string>uni0456.glif</string>
-    <key>uni0457</key>
-    <string>uni0457.glif</string>
     <key>uni0458</key>
     <string>uni0458.glif</string>
-    <key>uni045E</key>
-    <string>uni045E_.glif</string>
     <key>uni1435</key>
     <string>uni1435.glif</string>
     <key>uni1448</key>
     <string>uni1448.glif</string>
-    <key>uni1E20</key>
-    <string>uni1E_20.glif</string>
     <key>uni1E9E</key>
     <string>uni1E_9E_.glif</string>
     <key>uni1EAC</key>
