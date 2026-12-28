@@ -1688,28 +1688,6 @@
     <string>asciicircum.001.glif</string>
     <key>percent.001</key>
     <string>percent.001.glif</string>
-    <key>uni0302.alt01</key>
-    <string>uni0302.alt01.glif</string>
-    <key>uni0304.alt01</key>
-    <string>uni0304.alt01.glif</string>
-    <key>uni0308.case</key>
-    <string>uni0308.case.glif</string>
-    <key>uni0307.case</key>
-    <string>uni0307.case.glif</string>
-    <key>gravecomb.case</key>
-    <string>gravecomb.case.glif</string>
-    <key>acutecomb.case</key>
-    <string>acutecomb.case.glif</string>
-    <key>uni030B.case</key>
-    <string>uni030B_.case.glif</string>
-    <key>uni0302.case</key>
-    <string>uni0302.case.glif</string>
-    <key>uni030A.case</key>
-    <string>uni030A_.case.glif</string>
-    <key>tildecomb.case</key>
-    <string>tildecomb.case.glif</string>
-    <key>uni0304.case</key>
-    <string>uni0304.case.glif</string>
     <key>Ccommaaccent</key>
     <string>C_commaaccent.glif</string>
     <key>Tcommaaccent1</key>
@@ -2934,5 +2912,45 @@
     <string>uni0335.glif</string>
     <key>uni0336</key>
     <string>uni0336.glif</string>
+    <key>uni030D</key>
+    <string>uni030D_.glif</string>
+    <key>uni030E</key>
+    <string>uni030E_.glif</string>
+    <key>uni0310</key>
+    <string>uni0310.glif</string>
+    <key>uni033D</key>
+    <string>uni033D_.glif</string>
+    <key>uni033F</key>
+    <string>uni033F_.glif</string>
+    <key>uni0340</key>
+    <string>uni0340.glif</string>
+    <key>uni0341</key>
+    <string>uni0341.glif</string>
+    <key>uni0343</key>
+    <string>uni0343.glif</string>
+    <key>uni20DB</key>
+    <string>uni20D_B_.glif</string>
+    <key>uni20DC</key>
+    <string>uni20D_C_.glif</string>
+    <key>uni20F0</key>
+    <string>uni20F_0.glif</string>
+    <key>uni0316</key>
+    <string>uni0316.glif</string>
+    <key>uni0317</key>
+    <string>uni0317.glif</string>
+    <key>uni0329</key>
+    <string>uni0329.glif</string>
+    <key>uni032C</key>
+    <string>uni032C_.glif</string>
+    <key>uni032F</key>
+    <string>uni032F_.glif</string>
+    <key>uni0333</key>
+    <string>uni0333.glif</string>
+    <key>uni0348</key>
+    <string>uni0348.glif</string>
+    <key>uni0353</key>
+    <string>uni0353.glif</string>
+    <key>uni0359</key>
+    <string>uni0359.glif</string>
   </dict>
 </plist>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="uni20DB" format="1">
+  <advance width="0"/>
+  <unicode hex="20DB"/>
+  <outline>
+    <contour>
+      <point x="-300" y="646" type="move" name="MkTop"/>
+    </contour>
+    <contour>
+      <point x="-300" y="473" type="move" name="_MkTop"/>
+    </contour>
+    <contour>
+      <point x="-300" y="473" type="move" name="_Top"/>
+    </contour>
+    <contour>
+      <point x="-492" y="646"/>
+      <point x="-448" y="646"/>
+      <point x="-417" y="614"/>
+      <point x="-417" y="570"/>
+      <point x="-448" y="539"/>
+      <point x="-492" y="539"/>
+      <point x="-523" y="570"/>
+      <point x="-523" y="614"/>
+    </contour>
+    <contour>
+      <point x="-152" y="646"/>
+      <point x="-108" y="646"/>
+      <point x="-77" y="614"/>
+      <point x="-77" y="570"/>
+      <point x="-108" y="539"/>
+      <point x="-152" y="539"/>
+      <point x="-183" y="570"/>
+      <point x="-183" y="614"/>
+    </contour>
+    <contour>
+      <point x="-322" y="646"/>
+      <point x="-278" y="646"/>
+      <point x="-247" y="614"/>
+      <point x="-247" y="570"/>
+      <point x="-278" y="539"/>
+      <point x="-322" y="539"/>
+      <point x="-353" y="570"/>
+      <point x="-353" y="614"/>
+    </contour>
+  </outline>
+</glyph>
