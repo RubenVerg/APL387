@@ -4,6 +4,9 @@
   <unicode hex="005A"/>
   <outline>
     <contour>
+      <point x="453" y="610" type="move" name="Horn"/>
+    </contour>
+    <contour>
       <point x="282" y="325" type="move" name="Stroke"/>
     </contour>
     <contour>

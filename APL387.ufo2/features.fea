@@ -323,6 +323,7 @@ lookup Marktobaseattachmentlookup0 {
 
 lookup Marktobaseattachmentlookup1 {
   lookupflag 0;
+  markClass [\uni031B ] <anchor -185 534> @Horn;
   markClass [\gravecomb ] <anchor -349 483> @Top;
   markClass [\acutecomb ] <anchor -331 483> @Top;
   markClass [\uni0302 ] <anchor -330 473> @Top;
@@ -373,122 +374,184 @@ lookup Marktobaseattachmentlookup1 {
   markClass [\uni0353 ] <anchor -300 27> @Bottom;
   markClass [\uni0359 ] <anchor -301 116> @Bottom;
   markClass [\uni0328 ] <anchor -302 0> @Ogonek;
-  pos base [\A ] <anchor 507 20> mark @Ogonek
+  pos base [\A ] <anchor 335 552> mark @Horn
+	<anchor 507 20> mark @Ogonek
 	<anchor 298 0> mark @Bottom
 	<anchor 298 661> mark @Top;
-  pos base [\B \Beta ] <anchor 306 0> mark @Bottom
+  pos base [\B ] <anchor 409 574> mark @Horn
+	<anchor 306 0> mark @Bottom
 	<anchor 227 650> mark @Top;
-  pos base [\C \uni0421 ] <anchor 312 -10> mark @Bottom
+  pos base [\C ] <anchor 433 582> mark @Horn
+	<anchor 312 -10> mark @Bottom
 	<anchor 312 659> mark @Top;
-  pos base [\D ] <anchor 256 0> mark @Bottom
+  pos base [\D ] <anchor 395 574> mark @Horn
+	<anchor 256 0> mark @Bottom
 	<anchor 231 650> mark @Top;
-  pos base [\E ] <anchor 400 0> mark @Ogonek
+  pos base [\E ] <anchor 479 611> mark @Horn
+	<anchor 400 0> mark @Ogonek
 	<anchor 322 0> mark @Bottom
 	<anchor 322 650> mark @Top;
-  pos base [\F ] <anchor 114 -1> mark @Bottom
+  pos base [\F ] <anchor 479 610> mark @Horn
+	<anchor 114 -1> mark @Bottom
 	<anchor 308 650> mark @Top;
-  pos base [\G ] <anchor 312 -9> mark @Bottom
+  pos base [\G ] <anchor 433 582> mark @Horn
+	<anchor 312 -9> mark @Bottom
 	<anchor 312 659> mark @Top;
-  pos base [\H ] <anchor 298 0> mark @Bottom
+  pos base [\H ] <anchor 486 598> mark @Horn
+	<anchor 298 0> mark @Bottom
 	<anchor 300 650> mark @Top;
-  pos base [\I ] <anchor 302 0> mark @Bottom
+  pos base [\I ] <anchor 479 611> mark @Horn
+	<anchor 302 0> mark @Bottom
 	<anchor 300 651> mark @Top;
-  pos base [\J \uni0408 ] <anchor 241 -10> mark @Bottom
+  pos base [\J ] <anchor 502 611> mark @Horn
+	<anchor 241 -10> mark @Bottom
 	<anchor 400 651> mark @Top;
-  pos base [\K ] <anchor 287 0> mark @Bottom
+  pos base [\K ] <anchor 426 582> mark @Horn
+	<anchor 287 0> mark @Bottom
 	<anchor 282 649> mark @Top;
-  pos base [\L ] <anchor 303 0> mark @Bottom
+  pos base [\L ] <anchor 114 600> mark @Horn
+	<anchor 303 0> mark @Bottom
 	<anchor 295 651> mark @Top;
-  pos base [\M ] <anchor 303 0> mark @Bottom
+  pos base [\M ] <anchor 482 601> mark @Horn
+	<anchor 303 0> mark @Bottom
 	<anchor 300 657> mark @Top;
-  pos base [\N \Nu ] <anchor 303 0> mark @Bottom
+  pos base [\N ] <anchor 486 600> mark @Horn
+	<anchor 303 0> mark @Bottom
 	<anchor 295 650> mark @Top;
-  pos base [\O \Omicron \theta \uni041E ] <anchor 300 -10> mark @Bottom
+  pos base [\O ] <anchor 433 582> mark @Horn
+	<anchor 300 -10> mark @Bottom
 	<anchor 300 664> mark @Top;
-  pos base [\P \Rho \uni0420 ] <anchor 114 -1> mark @Bottom
+  pos base [\P ] <anchor 468 575> mark @Horn
+	<anchor 114 -1> mark @Bottom
 	<anchor 309 651> mark @Top;
-  pos base [\Q ] <anchor 301 -10> mark @Bottom
+  pos base [\Q ] <anchor 433 582> mark @Horn
+	<anchor 301 -10> mark @Bottom
 	<anchor 301 660> mark @Top;
-  pos base [\R ] <anchor 301 0> mark @Bottom
+  pos base [\R ] <anchor 435 569> mark @Horn
+	<anchor 301 0> mark @Bottom
 	<anchor 274 650> mark @Top;
-  pos base [\S \uni0405 ] <anchor 299 -8> mark @Bottom
+  pos base [\S ] <anchor 407 588> mark @Horn
+	<anchor 299 -8> mark @Bottom
 	<anchor 283 660> mark @Top;
-  pos base [\T \Phi \uni0422 ] <anchor 299 0> mark @Bottom
+  pos base [\T ] <anchor 499 609> mark @Horn
+	<anchor 299 0> mark @Bottom
 	<anchor 300 650> mark @Top;
-  pos base [\U ] <anchor 300 -10> mark @Bottom
+  pos base [\U ] <anchor 460 620> mark @Horn
+	<anchor 300 -10> mark @Bottom
 	<anchor 300 651> mark @Top;
-  pos base [\V ] <anchor 300 -10> mark @Bottom
+  pos base [\V ] <anchor 510 601> mark @Horn
+	<anchor 300 -10> mark @Bottom
 	<anchor 300 649> mark @Top;
-  pos base [\W ] <anchor 300 -10> mark @Bottom
+  pos base [\W ] <anchor 521 607> mark @Horn
+	<anchor 300 -10> mark @Bottom
 	<anchor 300 653> mark @Top;
-  pos base [\X \Chi \uni0425 ] <anchor 293 0> mark @Bottom
+  pos base [\X ] <anchor 476 599> mark @Horn
+	<anchor 293 0> mark @Bottom
 	<anchor 300 644> mark @Top;
-  pos base [\Y \Upsilon ] <anchor 299 0> mark @Bottom
+  pos base [\Y ] <anchor 491 598> mark @Horn
+	<anchor 299 0> mark @Bottom
 	<anchor 300 648> mark @Top;
-  pos base [\Z \Zeta ] <anchor 300 0> mark @Bottom
+  pos base [\Z ] <anchor 453 610> mark @Horn
+	<anchor 300 0> mark @Bottom
 	<anchor 286 650> mark @Top;
-  pos base [\a ] <anchor 462 18> mark @Ogonek
+  pos base [\a ] <anchor 391 397> mark @Horn
+	<anchor 462 18> mark @Ogonek
 	<anchor 296 483> mark @Top
 	<anchor 259 -10> mark @Bottom;
-  pos base [\b ] <anchor 346 -10> mark @Bottom
+  pos base [\b ] <anchor 155 614> mark @Horn
+	<anchor 346 -10> mark @Bottom
 	<anchor 343 665> mark @Top;
-  pos base [\c \uni0441 ] <anchor 318 -11> mark @Bottom
+  pos base [\c ] <anchor 413 417> mark @Horn
+	<anchor 318 -11> mark @Bottom
 	<anchor 310 484> mark @Top;
-  pos base [\d ] <anchor 254 -10> mark @Bottom
+  pos base [\d ] <anchor 445 614> mark @Horn
+	<anchor 254 -10> mark @Bottom
 	<anchor 257 665> mark @Top;
-  pos base [\e ] <anchor 318 0> mark @Ogonek
+  pos base [\e ] <anchor 413 417> mark @Horn
+	<anchor 318 0> mark @Ogonek
 	<anchor 318 -11> mark @Bottom
 	<anchor 300 484> mark @Top;
-  pos base [\f ] <anchor 252 0> mark @Bottom
+  pos base [\f ] <anchor 448 616> mark @Horn
+	<anchor 252 0> mark @Bottom
 	<anchor 354 697> mark @Top;
-  pos base [\g ] <anchor 285 -214> mark @Bottom
+  pos base [\g ] <anchor 467 421> mark @Horn
+	<anchor 285 -214> mark @Bottom
 	<anchor 282 483> mark @Top;
-  pos base [\h ] <anchor 318 0> mark @Bottom
+  pos base [\h ] <anchor 161 629> mark @Horn
+	<anchor 318 0> mark @Bottom
 	<anchor 358 665> mark @Top;
-  pos base [\i \uni0456 ] <anchor 324 0> mark @Bottom
+  pos base [\i ] <anchor 316 424> mark @Horn
+	<anchor 324 0> mark @Bottom
 	<anchor 319 666> mark @Top;
-  pos base [\j \uni0458 ] <anchor 218 -188> mark @Bottom
+  pos base [\j ] <anchor 340 417> mark @Horn
+	<anchor 218 -188> mark @Bottom
 	<anchor 329 666> mark @Top;
-  pos base [\k ] <anchor 314 0> mark @Bottom
+  pos base [\k ] <anchor 161 629> mark @Horn
+	<anchor 314 0> mark @Bottom
 	<anchor 298 675> mark @Top;
-  pos base [\l ] <anchor 384 0> mark @Bottom
+  pos base [\l ] <anchor 252 629> mark @Horn
+	<anchor 384 0> mark @Bottom
 	<anchor 252 680> mark @Top;
-  pos base [\m ] <anchor 295 0> mark @Bottom
+  pos base [\m ] <anchor 477 406> mark @Horn
+	<anchor 295 0> mark @Bottom
 	<anchor 315 483> mark @Top;
-  pos base [\n ] <anchor 314 0> mark @Bottom
+  pos base [\n ] <anchor 423 411> mark @Horn
+	<anchor 314 0> mark @Bottom
 	<anchor 312 483> mark @Top;
-  pos base [\o \omicron \uni043E ] <anchor 301 -11> mark @Bottom
+  pos base [\o ] <anchor 413 417> mark @Horn
+	<anchor 301 -11> mark @Bottom
 	<anchor 301 484> mark @Top;
-  pos base [\p ] <anchor 343 -241> mark @Bottom
+  pos base [\p ] <anchor 413 417> mark @Horn
+	<anchor 343 -241> mark @Bottom
 	<anchor 333 483> mark @Top;
-  pos base [\q ] <anchor 257 -241> mark @Bottom
+  pos base [\q ] <anchor 455 424> mark @Horn
+	<anchor 257 -241> mark @Bottom
 	<anchor 267 483> mark @Top;
-  pos base [\r ] <anchor 161 0> mark @Bottom
+  pos base [\r ] <anchor 421 430> mark @Horn
+	<anchor 161 0> mark @Bottom
 	<anchor 315 483> mark @Top;
-  pos base [\s \uni0455 ] <anchor 310 -10> mark @Bottom
+  pos base [\s ] <anchor 427 409> mark @Horn
+	<anchor 310 -10> mark @Bottom
 	<anchor 306 482> mark @Top;
-  pos base [\t ] <anchor 371 -11> mark @Bottom
+  pos base [\t ] <anchor 239 614> mark @Horn
+	<anchor 371 -11> mark @Bottom
 	<anchor 239 665> mark @Top;
-  pos base [\u ] <anchor 258 -11> mark @Bottom
+  pos base [\u ] <anchor 440 433> mark @Horn
+	<anchor 258 -11> mark @Bottom
 	<anchor 296 475> mark @Top;
-  pos base [\v \w \x ] <anchor 309 -9> mark @Bottom
+  pos base [\v ] <anchor 480 427> mark @Horn
+	<anchor 309 -9> mark @Bottom
 	<anchor 296 473> mark @Top;
-  pos base [\y ] <anchor 222 -216> mark @Bottom
+  pos base [\w ] <anchor 490 424> mark @Horn
+	<anchor 309 -9> mark @Bottom
+	<anchor 296 473> mark @Top;
+  pos base [\x ] <anchor 436 424> mark @Horn
+	<anchor 309 -9> mark @Bottom
+	<anchor 296 473> mark @Top;
+  pos base [\y ] <anchor 472 428> mark @Horn
+	<anchor 222 -216> mark @Bottom
 	<anchor 296 483> mark @Top;
-  pos base [\z ] <anchor 300 0> mark @Bottom
+  pos base [\z ] <anchor 416 431> mark @Horn
+	<anchor 300 0> mark @Bottom
 	<anchor 288 470> mark @Top;
-  pos base [\dotlessi ] <anchor 266 473> mark @Top
+  pos base [\dotlessi ] <anchor 316 424> mark @Horn
+	<anchor 266 473> mark @Top
 	<anchor 324 0> mark @Bottom;
-  pos base [\uni0237 ] <anchor 283 472> mark @Top
+  pos base [\uni0237 ] <anchor 340 417> mark @Horn
+	<anchor 283 472> mark @Top
 	<anchor 218 -188> mark @Bottom;
   pos base [\Alpha ] <anchor 299 659> mark @Top
 	<anchor 299 3> mark @Bottom;
+  pos base [\Beta ] <anchor 306 0> mark @Bottom
+	<anchor 227 650> mark @Top;
   pos base [\Gamma ] <anchor 310 650> mark @Top
 	<anchor 123 0> mark @Bottom;
   pos base [\uni0394 \Lambda ] <anchor 300 0> mark @Bottom
 	<anchor 300 659> mark @Top;
   pos base [\Epsilon ] <anchor 322 650> mark @Top
 	<anchor 322 0> mark @Bottom;
+  pos base [\Zeta ] <anchor 286 650> mark @Top
+	<anchor 300 0> mark @Bottom;
   pos base [\Eta \Pi \uni041D \uni041F ] <anchor 300 0> mark @Bottom
 	<anchor 300 650> mark @Top;
   pos base [\Theta ] <anchor 301 664> mark @Top
@@ -499,10 +562,22 @@ lookup Marktobaseattachmentlookup1 {
 	<anchor 287 0> mark @Bottom;
   pos base [\Mu \uni041C ] <anchor 300 657> mark @Top
 	<anchor 303 -1> mark @Bottom;
+  pos base [\Nu ] <anchor 295 650> mark @Top
+	<anchor 303 0> mark @Bottom;
+  pos base [\Omicron \theta \uni041E ] <anchor 300 664> mark @Top
+	<anchor 300 -10> mark @Bottom;
+  pos base [\Rho \uni0420 ] <anchor 309 651> mark @Top
+	<anchor 114 -1> mark @Bottom;
   pos base [\Sigma ] <anchor 295 651> mark @Top
 	<anchor 295 0> mark @Bottom;
   pos base [\Tau ] <anchor 299 650> mark @Top
 	<anchor 299 0> mark @Bottom;
+  pos base [\Upsilon ] <anchor 300 648> mark @Top
+	<anchor 299 0> mark @Bottom;
+  pos base [\Phi \uni0422 ] <anchor 300 650> mark @Top
+	<anchor 299 0> mark @Bottom;
+  pos base [\Chi \uni0425 ] <anchor 300 644> mark @Top
+	<anchor 293 0> mark @Bottom;
   pos base [\Psi ] <anchor 299 650> mark @Top
 	<anchor 298 0> mark @Bottom;
   pos base [\uni03A9 ] <anchor 294 664> mark @Top
@@ -533,6 +608,8 @@ lookup Marktobaseattachmentlookup1 {
 	<anchor 293 -10> mark @Bottom;
   pos base [\xi ] <anchor 213 -165> mark @Bottom
 	<anchor 263 646> mark @Top;
+  pos base [\omicron \uni043E ] <anchor 301 484> mark @Top
+	<anchor 301 -11> mark @Bottom;
   pos base [\pi ] <anchor 287 473> mark @Top
 	<anchor 300 0> mark @Bottom;
   pos base [\rho ] <anchor 318 483> mark @Top
@@ -555,6 +632,10 @@ lookup Marktobaseattachmentlookup1 {
 	<anchor 300 -7> mark @Bottom;
   pos base [\uni0404 ] <anchor 316 -10> mark @Bottom
 	<anchor 316 659> mark @Top;
+  pos base [\uni0405 ] <anchor 299 -8> mark @Bottom
+	<anchor 283 660> mark @Top;
+  pos base [\uni0408 ] <anchor 241 -10> mark @Bottom
+	<anchor 400 651> mark @Top;
   pos base [\uni040F ] <anchor 300 -106> mark @Bottom
 	<anchor 300 650> mark @Top;
   pos base [\uni0410 ] <anchor 299 3> mark @Bottom
@@ -576,6 +657,8 @@ lookup Marktobaseattachmentlookup1 {
 	<anchor 305 650> mark @Top;
   pos base [\uni041B ] <anchor 342 650> mark @Top
 	<anchor 329 0> mark @Bottom;
+  pos base [\uni0421 ] <anchor 312 -10> mark @Bottom
+	<anchor 312 659> mark @Top;
   pos base [\uni0423 ] <anchor 160 -2> mark @Bottom
 	<anchor 301 648> mark @Top;
   pos base [\uni0424 ] <anchor 300 0> mark @Bottom
@@ -630,6 +713,8 @@ lookup Marktobaseattachmentlookup1 {
 	<anchor 300 473> mark @Top;
   pos base [\uni0440 ] <anchor 336 -10> mark @Bottom
 	<anchor 333 483> mark @Top;
+  pos base [\uni0441 ] <anchor 318 -11> mark @Bottom
+	<anchor 310 484> mark @Top;
   pos base [\uni0442 ] <anchor 300 0> mark @Bottom
 	<anchor 300 472> mark @Top;
   pos base [\uni0443 ] <anchor 206 -211> mark @Bottom
@@ -660,6 +745,12 @@ lookup Marktobaseattachmentlookup1 {
 	<anchor 265 473> mark @Top;
   pos base [\uni0454 ] <anchor 292 -9> mark @Bottom
 	<anchor 292 483> mark @Top;
+  pos base [\uni0455 ] <anchor 310 -10> mark @Bottom
+	<anchor 306 482> mark @Top;
+  pos base [\uni0456 ] <anchor 324 0> mark @Bottom
+	<anchor 319 666> mark @Top;
+  pos base [\uni0458 ] <anchor 218 -188> mark @Bottom
+	<anchor 329 666> mark @Top;
   pos base [\NameMe.1528 ] <anchor 451 661> mark @Top
 	<anchor 300 0> mark @Bottom;
   pos base [\NameMe.1529 ] <anchor 347 650> mark @Top
@@ -858,7 +949,8 @@ lookup Marktobaseattachmentlookup1 {
 	<anchor 304 -11> mark @Bottom;
   pos base [\NameMe.1634 ] <anchor 238 -7> mark @Bottom
 	<anchor 351 478> mark @Top;
-  pos base [\uni25CC ] <anchor 301 36> mark @Ogonek
+  pos base [\uni25CC ] <anchor 407 540> mark @Horn
+	<anchor 301 36> mark @Ogonek
 	<anchor 301 36> mark @Bottom
 	<anchor 299 614> mark @Top;
   pos base [\I.propo ] <anchor 304 0> mark @Bottom
@@ -1104,6 +1196,7 @@ feature mkmk {
      language dflt ;
       lookup Marktomarklookup1;
 } mkmk;
+#Mark attachment classes (defined in GDEF, used in lookupflags)
 
 @GDEF_Simple = [\.null \nonmarkingreturn \space \exclam \quotedbl \numbersign 
 	\dollar \percent \ampersand \quotesingle \parenleft \parenright \asterisk \plus 
@@ -1292,7 +1385,7 @@ feature mkmk {
 	\uni0336 \uni030D \uni030E \uni0310 \uni033D \uni033F \uni0340 \uni0341 \uni0343 
 	\uni20DB \uni20DC \uni20F0 \uni0316 \uni0317 \uni0329 \uni032C \uni032F \uni0333 
 	\uni0348 \uni0353 \uni0359 \uni1FCE \uni1FCD \uni1FDE \uni1FDD \uni1FEE \uni1FED 
-	\uni1FC1 ];
+	\uni1FC1 \uni031B ];
 
 table GDEF {
   GlyphClassDef @GDEF_Simple, , @GDEF_Mark, ;
